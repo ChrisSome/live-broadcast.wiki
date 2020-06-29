@@ -9,6 +9,7 @@
  sign	     N	        N	        签名
  page        Y          Y               当前页
  size        Y          Y               每页数
+ pid         N          Y               帖子id
 
 返回结果
 {
