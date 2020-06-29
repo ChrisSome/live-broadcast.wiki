@@ -84,3 +84,21 @@
     "msg": "ok",
     "data": null
 }
+
+16. 用户关注/取消关注（http://{{url}}/api/user/user/follow）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称    是否必填	是否加入验签	参数说明
+ sign	     Y	         N	        签名
+ follow_id   Y           Y              关注用户id
+ action      Y           Y              行为：add:关注  del：取消关注
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": null
+}
