@@ -105,3 +105,52 @@
     "msg": "ok",
     "data": null
 }
+
+16. 用户收藏帖子列表（http://{{url}}/api/user/userOperate/posts）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ action_type   Y           Y            1:点赞 2收藏 3举报  4 5 6对应相反操作
+ type          Y           Y            1:帖子 2 评论
+返回结果
+当type=1时
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 1,
+        "data": [
+            {
+                "user_nickname": "申请昵称",
+                "user_photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "post_title": "标题1121",
+                "post_content": "标题1121",
+                "p_create_at": "2020-06-16 13:11:19",
+                "created_at": "2020-06-28 16:36:17"
+            }
+        ]
+    }
+}
+
+当type=2时
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 1,
+        "data": [
+            {
+                "user_nickname": "申请昵称",
+                "user_photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "content": "评论内容",
+                "c_created_at": "2020-06-27 17:05:24",
+                "created_at": "2020-06-30 01:13:36"
+            }
+        ]
+    }
+}
