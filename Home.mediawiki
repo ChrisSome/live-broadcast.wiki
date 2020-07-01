@@ -155,7 +155,7 @@
     }
 }
 
-16. 用户被点赞帖子及评论列表（http://{{url}}/api/user/userOperate/posts）
+16. 用户被点赞帖子及评论列表（http://{{url}}/api/user/userOperate/fabolus）
  请求方式： POST
  是否登陆： true
 
