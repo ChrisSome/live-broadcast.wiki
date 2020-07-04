@@ -248,44 +248,14 @@
         "posts": {
             "data": [
                 {
-                    "id": 2,
-                    "user_id": 2,
-                    "nickname": "321",
-                    "head_photo": "",
                     "title": "1231",
-                    "status": 3,
-                    "is_top": 1,
-                    "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
-                    "remark": "",
-                    "hit": 22,
-                    "fabolus_number": 110,
-                    "created_at": "2020-06-16 14:21:45",
-                    "updated_at": "2020-06-23 17:04:46",
-                    "respon_number": 0,
-                    "initative_user_id": 1,
-                    "report_time": null,
-                    "examine_tme": null,
-                    "cat_id": 1
+                    "img": null,
+                    "created_at": "2020-06-16 14:21:45"
                 },
                 {
-                    "id": 1,
-                    "user_id": 1,
-                    "nickname": "123",
-                    "head_photo": "",
                     "title": "标题1121",
-                    "status": 3,
-                    "is_top": 0,
-                    "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
-                    "remark": "",
-                    "hit": 12,
-                    "fabolus_number": 333,
-                    "created_at": "2020-06-16 13:11:19",
-                    "updated_at": "2020-06-22 11:40:00",
-                    "respon_number": 12,
-                    "initative_user_id": null,
-                    "report_time": null,
-                    "examine_tme": null,
-                    "cat_id": 1
+                    "img": null,
+                    "created_at": "2020-06-16 13:11:19"
                 }
             ],
             "count": 2
