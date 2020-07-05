@@ -319,6 +319,8 @@
  请求参数：
  参数名称       是否必填	是否加入验签	参数说明
  sign	       Y	   N	        签名
+ page
+ size
 返回结果
 {
     "code": 0,
@@ -339,5 +341,50 @@
             }
         ],
         "count": 2
+    }
+}
+
+
+20. 查看帖子详情（http://{{url}}/api/user/post/detail）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ size
+ id            Y           Y            帖子id
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "basic": {
+            "title": "1231",
+            "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
+            "created_at": "2020-06-16 14:21:45",
+            "hit": 22,    //点击量
+            "fabolus_number": 110,   //点赞数
+            "status": 6,
+            "is_collect": 0  //用户是否收藏
+        },
+        "comment": {
+            "data": [
+                {
+                    "content": "fsfasdfa",
+                    "created_at": "2020-06-27 17:46:52",
+                    "fabolus_number": 0
+                },
+                {
+                    "content": "",
+                    "created_at": "2020-07-05 21:18:56",
+                    "fabolus_number": 0
+                }
+            ],
+            "count": 2
+        }
     }
 }
