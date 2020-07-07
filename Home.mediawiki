@@ -446,3 +446,22 @@
         "count": 2
     }
 }
+
+
+22. 帖子操作（http://{{url}}/api/user/post/operate）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+  id            Y           Y           帖子id
+  type          Y           Y           操作类型 1:点赞 2收藏 3举报
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
