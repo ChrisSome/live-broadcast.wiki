@@ -388,3 +388,61 @@
         }
     }
 }
+
+21. 查看帖子二级评论（http://{{url}}/api/user/post/childComments）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ size
+ comment_id    Y           Y            父评论id
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "content": "fsfasdfa",
+                "created_at": "2020-06-27 17:46:52",
+                "fabolus_number": 0,
+                "user_id": 2,
+                "t_u_id": 2,
+                "uInfo": {
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "tuInfo": {
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                }
+            },
+            {
+                "content": "",
+                "created_at": "2020-07-05 21:18:56",
+                "fabolus_number": 0,
+                "user_id": 2,
+                "t_u_id": 1,
+                "uInfo": {
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "tuInfo": {
+                    "mobile": "13955255409",
+                    "nickname": "申请昵称",
+                    "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+                }
+            }
+        ],
+        "count": 2
+    }
+}
