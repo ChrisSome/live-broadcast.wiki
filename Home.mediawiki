@@ -483,3 +483,22 @@
     "msg": "操作成功",
     "data": null
  }
+
+24. 帖子评论（http://{{url}}/api/user/post/comment）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ post_id        Y           Y           帖子id
+ comment_id     N                       评论id，无comment_id默认评论帖子
+ content        Y                       评论内容 64长度
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
