@@ -502,3 +502,22 @@
     "msg": "操作成功",
     "data": null
  }
+
+25. 发布帖子（http://{{url}}/api/user/post/add）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ title          Y                       帖子标题
+ cat_id         Y                       帖子分类
+ content        Y                       帖子内容，长度1024
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
