@@ -521,3 +521,23 @@
     "msg": "操作成功",
     "data": null
  }
+
+26. oss上传文件（http://{{url}}/api/user/ossUpload）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ file           Y                       上传图片
+ type           Y                       图片类型 可选：avatar, system, option, other
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "",
+    "data": {
+        "imgUrl": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/83c8860232c599e8.jpeg"
+    }
+ }
