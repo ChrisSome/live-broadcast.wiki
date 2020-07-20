@@ -7,16 +7,25 @@
  token      Y           用户token
  roomId     Y           房间/比赛编号                 
 返回结果 
-{
-    "code":200,
-    "msg":"ok",
-    "data":{
-           "msgType":"info",
-           "msgContent": 
-                      {
-                       "fd":1,
-                       "mid":"gnAwTOcZQerqgeH",
-                       "id":2,
-                       "nickname":"etVII8",
-                       "photo":"https:\/\/www.gravatar.com\/avatar\/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"},
-                       "uOnline":["{\"id\":2,\"nickname\":\"etVII8\",\"photo\":\"https:\\\/\\\/www.gravatar.com\\\/avatar\\\/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon\"}"]}}
+ {
+    "code": 200,
+    "msg": "ok",
+    "data": {
+        "msgType": "info",
+        "msgContent": 
+          {
+                "fd": 1,
+                "mid": gnAwTOcZQerqgeH,
+                "id": 2,
+                "nickname": "etVII8",
+                "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",       
+            },
+         "uOnline": [
+                {
+                    "id": "2",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                }
+            ]
+    }
+ }
