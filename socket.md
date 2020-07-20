@@ -6,7 +6,8 @@
  参数名称    是否必填	参数说明
  token      Y           用户token
  roomId     Y           房间/比赛编号                 
-返回结果 {
+返回结果 
+{
     "code":200,
     "msg":"ok",
     "data":{
