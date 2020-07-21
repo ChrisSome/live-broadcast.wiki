@@ -512,7 +512,8 @@
 
  请求参数：
  参数名称       是否必填	是否加入验签	参数说明
-  id            Y           Y           帖子id
+  post_id       Y           Y           帖子id
+  comment_id    Y           Y           评论id
   type          Y           Y           操作类型 1:点赞 2收藏 3举报
 
  返回结果
