@@ -628,3 +628,77 @@
         "isMe": true
     }
 }
+
+
+27. 关注列表（http://{{url}}/api/user/myFollowUserPosts）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ page           
+ size
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": null,
+                "user_id": null,
+                "title": "帖子标题2",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-07-22 15:12:53",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            },
+            {
+                "id": null,
+                "user_id": null,
+                "title": "标题1121",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            },
+            {
+                "id": null,
+                "user_id": null,
+                "title": "1231",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-06-16 14:21:45",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            }
+        ],
+        "count": 3
+    }
+}
