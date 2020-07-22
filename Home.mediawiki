@@ -613,7 +613,7 @@
 
 
  返回结果
- {
+{
     "code": 0,
     "msg": "ok",
     "data": {
@@ -622,7 +622,9 @@
         "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
         "fansCount": 0,
         "followingCount": 2,
-        "postsCount": 0,
-        "isMe" : true
+        "postCount": 3,
+        "commentCount": 5,
+        "collectCount": 1,
+        "isMe": true
     }
 }
