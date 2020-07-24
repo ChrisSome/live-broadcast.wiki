@@ -760,7 +760,23 @@
             }
         ],
         "collectCount": 0,
-        "collectList": [],
+        "collectList": [
+             {
+                "content": "评论内容",
+                "id": 1,
+                "created_at": "2020-06-27 17:05:24",
+                "fabolus_number": 1,
+                "is_fabolus": true,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            }
+          ],
         "commentCount": 0,
         "commentsList": [],
         "isMe": true
