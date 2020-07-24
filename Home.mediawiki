@@ -646,7 +646,9 @@
  请求参数：
  参数名称       是否必填	是否加入验签	参数说明
  uid            N                       用户id
-
+ type           N                         1:帖子 2评论 3 收藏
+ page
+ size
 
  返回结果
 {
@@ -838,3 +840,28 @@
         "count": 3
     }
 }
+
+
+27. 用户修改个人信息（http://{{url}}/api/user/edit-user）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ pre_photo          N                            头像
+ pre_nickname       N                            昵称
+ pre_mobile         N                            手机号
+ update_wx          N                            是否修改微信信息
+ wx_photo           N                            微信头像
+ wx_name            N                            微信名
+ third_wx_openid    N                            第三放id
+ type           Y                       图片类型 可选：avatar, system, option, other
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "OK",
+    "data": null
+ }
