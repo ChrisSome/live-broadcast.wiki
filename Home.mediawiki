@@ -857,7 +857,6 @@
  wx_photo           N                            微信头像
  wx_name            N                            微信名
  third_wx_openid    N                            第三放id
- type           Y                       图片类型 可选：avatar, system, option, other
 
  返回结果
  {
