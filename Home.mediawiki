@@ -866,13 +866,13 @@
 
  请求参数：
  参数名称          是否必填	是否加入验签	参数说明
- pre_photo          N                            头像
- pre_nickname       N                            昵称
- pre_mobile         N                            手机号
+ photo              N                            头像
+ nickname           N                            昵称
+ mobile             N                            手机号
  update_wx          N                            是否修改微信信息
  wx_photo           N                            微信头像
  wx_name            N                            微信名
- third_wx_openid    N                            第三放id
+ third_wx_openid    N                            第三方id
 
  返回结果
  {
