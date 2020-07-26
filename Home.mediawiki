@@ -1059,3 +1059,11 @@
         "count": 2
     }
 }
+
+30 消息中心（http://{{url}}/api/user/messageCenter）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ type              N                            消息类型
