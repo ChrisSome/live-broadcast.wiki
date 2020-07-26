@@ -952,3 +952,42 @@
         "created_at": "2020-05-13 10:55:20"
     }
 }
+
+29. 用户草稿箱（http://{{url}}/api/user/drafts）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ 
+ 
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 2,
+                "user_id": 2,
+                "title": "1231",
+                "status": 5,
+                "is_top": 1,
+                "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
+                "remark": "",
+                "hit": 22,
+                "fabolus_number": 109,
+                "created_at": "2020-06-16 14:21:45",
+                "updated_at": "2020-06-23 17:04:46",
+                "is_reprint": 0,
+                "respon_number": 2,
+                "img": "",
+                "cat_id": 1,
+                "is_refine": 1,
+                "collect_number": 1
+            }
+        ],
+        "count": 1
+    }
+}
