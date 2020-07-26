@@ -876,7 +876,28 @@
 
  返回结果
  {
+    {
     "code": 0,
-    "msg": "OK",
+    "msg": "",
+    "data": {
+        "id": 2,
+        "nickname": "etVII8",
+        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+        "mobile": "15670660962"
+    }
+}
+
+28. 推出登录（http://{{url}}/api/user/logout）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+
+ 返回结果
+ {
+    {
+    "code": 0,
+    "msg": "",
     "data": null
- }
+}
