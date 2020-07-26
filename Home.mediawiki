@@ -609,6 +609,7 @@
  cat_id         Y                       帖子分类
  content        Y                       帖子内容，长度1024
  is_save        Y                       是否保存草稿箱，0:否 1:是
+ pid            N                       帖子id
 
  返回结果
  {
