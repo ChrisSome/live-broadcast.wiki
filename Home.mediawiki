@@ -992,3 +992,70 @@
         "count": 1
     }
 }
+
+29. 分类帖子列表（http://{{url}}/api/user/postCat）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ cat_id            Y                            分类id
+
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 3,
+                "user_id": 2,
+                "title": "标题1121",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": 0,
+                "fabolus_number": 0,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-09 17:09:13",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 1,
+                "user_id": 1,
+                "title": "999999",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://t8.baidu.com/it/u=3571592872,3353494284&fm=79&app=86&size=h300&n=0&g=4n&f=jpeg?sec=1595922789&t=f6a691e56c290dff1a27ee34afbb2c88",
+                "created_at": "2020-06-16 13:11:19",
+                "hit": 12,
+                "fabolus_number": 328,
+                "respon_number": 27,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 1,
+                    "nickname": "申请昵称",
+                    "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+                },
+                "is_follow": true,
+                "is_collect": false,
+                "lasted_resp": "2020-07-24 00:14:26",
+                "is_fabolus": true,
+                "is_me": false,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            }
+        ],
+        "count": 2
+    }
+}
