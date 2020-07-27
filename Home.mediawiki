@@ -500,65 +500,56 @@
     "msg": "ok",
     "data": {
         "fatherComment": {
-            "id": 1,
-            "parent_id": 1,
-            "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+            "id": 64,
+            "parent_id": 18,
+            "parent_content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
             "parent_type": 0,
-            "content": "评论内容",
-            "created_at": "2020-06-27 17:05:24",
-            "fabolus_number": 1,
-            "is_fabolus": true,
+            "content": "dfsdfsdfds",
+            "created_at": "2020-07-27 11:38:08",
+            "fabolus_number": 0,
+            "is_fabolus": false,
             "userInfo": {
-                "id": 2,
-                "mobile": "15670660962",
-                "nickname": "etVII8",
-                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                "id": 4,
+                "mobile": "17343214246",
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
             },
             "is_follow": false,
-            "respon_number": 0
+            "respon_number": 1,
+            "tuInfo": {
+                "mobile": "13955255409",
+                "nickname": "申请昵称",
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+            }
         },
         "childComment": [
             {
-                "id": 2,
-                "parent_id": 1,
-                "parent_content": "评论内容",
-                "parent_type": 1,
-                "content": "fsfasdfa",
-                "created_at": "2020-06-27 17:46:52",
-                "fabolus_number": 1,
-                "is_fabolus": false,
-                "userInfo": {
-                    "id": 2,
-                    "mobile": "15670660962",
-                    "nickname": "etVII8",
-                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
-                },
-                "is_follow": false,
-                "respon_number": 0
-            },
-            {
-                "id": 3,
-                "parent_id": 1,
-                "parent_content": "评论内容",
-                "parent_type": 1,
-                "content": "",
-                "created_at": "2020-07-05 21:18:56",
+                "id": 65,
+                "parent_id": 64,
+                "parent_content": "dfsdfsdfds",
+                "parent_type": 64,
+                "content": "sdfdssfdsfssdfs",
+                "created_at": "2020-07-27 11:38:22",
                 "fabolus_number": 0,
                 "is_fabolus": false,
                 "userInfo": {
-                    "id": 2,
-                    "mobile": "15670660962",
-                    "nickname": "etVII8",
-                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                    "id": 4,
+                    "mobile": "17343214246",
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
                 },
                 "is_follow": false,
-                "respon_number": 0
+                "respon_number": 0,
+                "tuInfo": {
+                    "mobile": "17343214246",
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
+                }
             }
         ],
-        "count": 2
+        "count": 1
     }
 }
-
 22. 帖子操作（http://{{url}}/api/user/post/operate）
  请求方式： POST
  是否登陆： true
