@@ -1325,8 +1325,8 @@ type == 4
     }
 }
 
-31 消息数量（http://{{url}}/api/user/userFeedBack）
- 请求方式： GET
+32 用户反馈（http://{{url}}/api/user/userFeedBack）
+ 请求方式： POST
  是否登陆： true
 
  请求参数：
