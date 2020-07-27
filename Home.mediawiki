@@ -507,7 +507,7 @@
             "content": "评论内容",
             "created_at": "2020-06-27 17:05:24",
             "fabolus_number": 1,
-            "is_fabolus": false,
+            "is_fabolus": true,
             "userInfo": {
                 "id": 2,
                 "mobile": "15670660962",
@@ -519,40 +519,40 @@
         },
         "childComment": [
             {
+                "id": 2,
+                "parent_id": 1,
+                "parent_content": "评论内容",
+                "parent_type": 1,
                 "content": "fsfasdfa",
                 "created_at": "2020-06-27 17:46:52",
                 "fabolus_number": 1,
-                "user_id": 2,
-                "t_u_id": 2,
-                "uInfo": {
+                "is_fabolus": false,
+                "userInfo": {
                     "id": 2,
                     "mobile": "15670660962",
                     "nickname": "etVII8",
                     "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
                 },
-                "tuInfo": {
-                    "mobile": "15670660962",
-                    "nickname": "etVII8",
-                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
-                }
+                "is_follow": false,
+                "respon_number": 0
             },
             {
+                "id": 3,
+                "parent_id": 1,
+                "parent_content": "评论内容",
+                "parent_type": 1,
                 "content": "",
                 "created_at": "2020-07-05 21:18:56",
                 "fabolus_number": 0,
-                "user_id": 2,
-                "t_u_id": 1,
-                "uInfo": {
+                "is_fabolus": false,
+                "userInfo": {
                     "id": 2,
                     "mobile": "15670660962",
                     "nickname": "etVII8",
                     "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
                 },
-                "tuInfo": {
-                    "mobile": "13955255409",
-                    "nickname": "申请昵称",
-                    "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
-                }
+                "is_follow": false,
+                "respon_number": 0
             }
         ],
         "count": 2
