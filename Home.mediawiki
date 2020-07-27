@@ -1184,13 +1184,16 @@ type == 4
         "data": [
             {
                 "id": 1,
-                "title": "测试公告1",
-                "content": "测试公告",
-                "status": 1,    //0:未读 1:已读
+                "title": "测试标题",
+                "content": "你的帖子未通过审核，点击重新编辑",
+                "status": 0,
                 "admin_id": 1,
                 "created_at": "2020-05-13 10:55:20",
                 "updated_at": "2020-05-13 10:55:20",
-                "user_id": 2
+                "user_id": 2,
+                "type": 1,
+                "post_id": 1,
+                "comment_id": 0
             }
         ],
         "count": 1
