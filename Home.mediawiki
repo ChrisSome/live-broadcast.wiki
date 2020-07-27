@@ -1340,3 +1340,35 @@ type == 4
     "msg": "ok",
     "data": null
 }
+
+33 评论详情（http://{{url}}/api/user/commentInfo）
+ 请求方式： POST
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ comment_id         Y                           评论id
+
+
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 1,
+        "parent_id": 1,
+        "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+        "parent_type": 0,
+        "content": "评论内容",
+        "created_at": "2020-06-27 17:05:24",
+        "fabolus_number": 1,
+        "is_fabolus": true,
+        "userInfo": {
+            "id": 2,
+            "mobile": "15670660962",
+            "nickname": "etVII8",
+            "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+        },
+        "is_follow": false,
+        "respon_number": 0
+    }
+}
