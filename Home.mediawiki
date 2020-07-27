@@ -914,6 +914,7 @@
  size
 
  返回结果
+type == 1  or type == 2
 {
     "code": 0,
     "msg": "ok",
@@ -931,6 +932,112 @@
             }
         ],
         "count": 1
+    }
+}
+type == 3 
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "标题1121",
+                "content": "标题1121",
+                "post_id": 3,
+                "comment_id": 0,
+                "created_at": "2020-07-26 20:28:50"
+            },
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "1231",
+                "content": "1231",
+                "post_id": 2,
+                "comment_id": 0,
+                "created_at": "2020-07-26 11:54:46"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "用户发表评论12",
+                "post_id": 0,
+                "comment_id": 5,
+                "created_at": "2020-07-24 00:22:30"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "fsfasdfa",
+                "post_id": 0,
+                "comment_id": 2,
+                "created_at": "2020-07-24 00:22:01"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "评论内容",
+                "post_id": 0,
+                "comment_id": 1,
+                "created_at": "2020-07-24 00:20:17"
+            }
+        ],
+        "count": 5
+    }
+}
+type == 4
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "parent_id": 1,
+                "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "parent_type": 0,
+                "content": "评论内容",
+                "created_at": "2020-06-27 17:05:24",
+                "fabolus_number": 1,
+                "is_fabolus": true,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            },
+            {
+                "id": 15,
+                "parent_id": 8,
+                "parent_content": "post评论",
+                "parent_type": 8,
+                "content": "post评论给8评论1",
+                "created_at": "2020-07-23 23:53:23",
+                "fabolus_number": 0,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            }
+        ],
+        "count": 2
     }
 }
 
