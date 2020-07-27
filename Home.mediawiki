@@ -482,7 +482,7 @@
     }
 }
 21. 查看帖子二级评论（http://{{url}}/api/user/post/childComments）
- 请求方式： POST
+ 请求方式： GET
  是否登陆： true
 
 
