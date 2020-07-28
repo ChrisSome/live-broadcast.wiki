@@ -1120,20 +1120,45 @@ type == 4
  请求参数：
  参数名称          是否必填	是否加入验签	参数说明
  cat_id            Y                            分类id
+ type              N                             1:精华 0:全部
 
 返回结果
 {
     "code": 0,
     "msg": "ok",
     "data": {
-        "data": [
+        "postList": [
             {
-                "id": 3,
+                "id": 37,
+                "user_id": 4,
+                "title": "所发生的电风扇",
+                "content": "[object Object]",
+                "img": null,
+                "created_at": "2020-07-27 14:27:53",
+                "hit": 0,
+                "fabolus_number": 1,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 4,
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/17d12b79eea26287.png"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-27 14:27:53",
+                "is_fabolus": false,
+                "is_me": false,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 32,
                 "user_id": 2,
-                "title": "标题1121",
-                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
-                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
-                "created_at": "2020-07-09 17:09:13",
+                "title": "标题123456",
+                "content": "内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456",
+                "img": null,
+                "created_at": "2020-07-27 13:18:35",
                 "hit": 0,
                 "fabolus_number": 0,
                 "respon_number": 0,
@@ -1145,7 +1170,31 @@ type == 4
                 },
                 "is_follow": false,
                 "is_collect": false,
-                "lasted_resp": "2020-07-09 17:09:13",
+                "lasted_resp": "2020-07-27 13:18:35",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 3,
+                "user_id": 2,
+                "title": "标题1121",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": 0,
+                "fabolus_number": 1,
+                "respon_number": 2,
+                "collect_number": 1,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-26 20:47:43",
                 "is_fabolus": false,
                 "is_me": true,
                 "cat_name": "赛事板块",
@@ -1161,22 +1210,36 @@ type == 4
                 "hit": 12,
                 "fabolus_number": 328,
                 "respon_number": 27,
-                "collect_number": 0,
+                "collect_number": 1,
                 "userInfo": {
                     "id": 1,
                     "nickname": "申请昵称",
                     "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
                 },
                 "is_follow": true,
-                "is_collect": false,
+                "is_collect": true,
                 "lasted_resp": "2020-07-24 00:14:26",
-                "is_fabolus": true,
+                "is_fabolus": false,
                 "is_me": false,
                 "cat_name": "赛事板块",
                 "cat_id": 1
             }
         ],
-        "count": 2
+        "pcount": 4,
+        "catInfo": {
+            "img": [
+                {
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
+                    "url": "www.baidu.com"
+                },
+                {
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
+                    "url": "www.baidu.com"
+                }
+            ],
+            "id": 1,
+            "name": "赛事板块"
+        }
     }
 }
 
