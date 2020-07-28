@@ -1221,7 +1221,7 @@ type == 4
         ],
         "pcount": 4,
         "catInfo": {
-            "img": [
+            "imgs": [
                 {
                     "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
                     "url": "www.baidu.com"
@@ -1232,11 +1232,24 @@ type == 4
                 }
             ],
             "id": 1,
-            "name": "赛事板块"
+            "name": "赛事板块",
+            "annoucement": [
+                {
+                    "id": 1,
+                    "title": "公告标题",
+                    "content": "公告内容",
+                    "url": "baidu.com"
+                },
+                {
+                    "id": 2,
+                    "title": "标题2",
+                    "content": "是否撒的方式打发撒风",
+                    "url": null
+                }
+            ]
         }
     }
 }
-
 30 消息中心（http://{{url}}/api/user/messageCenter）
  请求方式： GET
  是否登陆： true
