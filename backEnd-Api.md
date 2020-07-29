@@ -1493,7 +1493,7 @@ sie
 
 返回结果：
     
-{
+    {
     "code": 0,
     "msg": "ok",
     "data": {
@@ -1505,4 +1505,4 @@ sie
             "user_message:type_3": "2"
         }
     }
-}
+    }
