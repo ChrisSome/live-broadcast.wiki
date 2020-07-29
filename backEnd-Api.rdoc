@@ -71,11 +71,9 @@
 }
 
 
- 2用户删除评论（http://{{url}}/api/user/post/del）
+ 2 用户删除评论（http://{{url}}/api/user/post/del）
  请求方式： POST
  是否登陆： true
-
-
 
  请求参数：
  参数名称    是否必填	是否加入验签	参数说明
@@ -88,7 +86,7 @@
     "data": null
 }
 
-16. 用户关注/取消关注（http://{{url}}/api/user/user/follow）
+3. 用户关注/取消关注（http://{{url}}/api/user/user/follow）
  请求方式： POST
  是否登陆： true
 
