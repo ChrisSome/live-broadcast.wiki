@@ -1,0 +1,1457 @@
+14. 获取用户评论列表（http://{{url}}/api/user/comment/getList）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称    是否必填	是否加入验签	参数说明
+ sign	     N	        N	        签名
+ page        Y          Y               当前页
+ size        Y          Y               每页数
+ pid         N          Y               帖子id
+
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 2,
+        "data": [
+            {
+                "id": 2,
+                "post_id": 2,
+                "post_title": "21312",
+                "content": "fsfasdfa",
+                "parent_id": 1,
+                "status": 0,
+                "next_count": 0,
+                "fabolus_number": 0,
+                "parent_user_id": 0,
+                "parent_user_nickname": "",
+                "path": "",
+                "created_at": "2020-06-27 17:46:52",
+                "updated_at": "2020-06-27 17:46:52",
+                "t_u_id": 0,
+                "uInfo": {
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                }
+            },
+            {
+                "id": 1,
+                "post_id": 1,
+                "post_title": "标题1121",
+                "content": "评论内容",
+                "parent_id": 0,
+                "status": 0,
+                "next_count": 0,
+                "fabolus_number": 0,
+                "parent_user_id": 0,
+                "parent_user_nickname": "",
+                "path": "",
+                "created_at": "2020-06-27 17:05:24",
+                "updated_at": "2020-06-27 17:05:24",
+                "t_u_id": 1,
+                "uInfo": {
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "tuInfo": {
+                    "mobile": "13955255409",
+                    "nickname": "申请昵称",
+                    "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+                }
+            }
+        ]
+    }
+}
+}
+
+
+15. 用户删除评论（http://{{url}}/api/user/post/del）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称    是否必填	是否加入验签	参数说明
+ sign	     N	         N	        签名
+ post_id     Y           Y              帖子id
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": null
+}
+
+16. 用户关注/取消关注（http://{{url}}/api/user/user/follow）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称    是否必填	是否加入验签	参数说明
+ sign	     Y	         N	        签名
+ follow_id   Y           Y              关注用户id
+ action_type Y           Y              行为：add:关注  del：取消关注
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": null
+}
+
+16. 用户收藏帖子列表（http://{{url}}/api/user/userOperate/posts）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ action_type   Y           Y            1:点赞 2收藏 3举报  4 5 6对应相反操作
+ type          Y           Y            1:帖子 2 评论
+返回结果
+当type=1时
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 1,
+        "data": [
+            {
+                "user_nickname": "申请昵称",
+                "user_photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "post_title": "标题1121",
+                "post_content": "标题1121",
+                "p_create_at": "2020-06-16 13:11:19",
+                "created_at": "2020-06-28 16:36:17"
+            }
+        ]
+    }
+}
+
+当type=2时
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 1,
+        "data": [
+            {
+                "user_nickname": "申请昵称",
+                "user_photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "content": "评论内容",
+                "c_created_at": "2020-06-27 17:05:24",
+                "created_at": "2020-06-30 01:13:36"
+            }
+        ]
+    }
+}
+
+16. 用户被点赞帖子及评论列表（http://{{url}}/api/user/userOperate/fabolus）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ action_type   Y           Y            1:点赞 2收藏 3举报  4 5 6对应相反操作
+ type          Y           Y            1:帖子 2 评论  3综合
+ page
+ sie
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 1,
+        "data": [
+            {
+                "nickname": "申请昵称", //点赞人昵称
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "title": "标题1121",   //评论title为空
+                "content": "标题1121", //内容 ，取前30个汉字
+                "c_create_at": "2020-06-16 13:11:19", //帖子或评论创建时间
+                "created_at": "2020-06-28 16:36:17",   //点赞时间
+                "type": 1,   //1:帖子 2:评论
+            }
+        ]
+    }
+}
+
+16. 回复我的列表（http://{{url}}/api/user/user/replyComments）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ sie
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "count": 2,
+        "data": {
+            "comments": {
+                "title": "",
+                "p_created_at": "",
+                "content": "fsfasdfa",
+                "nickname": "etVII8",
+                "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                "created_at": "2020-06-27 17:46:52"
+            },
+            "posts": [
+                {
+                    "title": "标题1121",
+                    "p_created_at": "2020-06-16 13:11:19",
+                    "content": "评论内容",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                    "created_at": "2020-06-27 17:05:24"
+                }
+            ]
+        }
+    }
+}
+
+----------------------社区中心--------------------------------
+
+17. 精华页--置顶帖子及分类列表（http://{{url}}/api/community/pList）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ sie
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "posts": {
+            "data": [
+                {
+                    "id": 2,
+                    "user_id": 2,
+                    "title": "1231",
+                    "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
+                    "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                    "created_at": "2020-06-16 14:21:45",
+                    "hit": 22,
+                    "fabolus_number": 110,
+                    "respon_number": 0,
+                    "userInfo": {
+                        "id": 2,
+                        "nickname": "etVII8",
+                        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                    },
+                    "is_follow": false,
+                    "is_collect": true,
+                    "lasted_resp": "2020-07-05 21:18:56"
+                },
+                {
+                    "id": 3,
+                    "user_id": 2,
+                    "title": "标题1121",
+                    "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                    "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                    "created_at": "2020-07-09 17:09:13",
+                    "hit": 0,
+                    "fabolus_number": 0,
+                    "respon_number": 0,
+                    "userInfo": {
+                        "id": 2,
+                        "nickname": "etVII8",
+                        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                    },
+                    "is_follow": false,
+                    "is_collect": false,
+                    "lasted_resp": ""
+                },
+                {
+                    "id": 1,
+                    "user_id": 1,
+                    "title": "标题1121",
+                    "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                    "img": "https://t8.baidu.com/it/u=3571592872,3353494284&fm=79&app=86&size=h300&n=0&g=4n&f=jpeg?sec=1595922789&t=f6a691e56c290dff1a27ee34afbb2c88",
+                    "created_at": "2020-06-16 13:11:19",
+                    "hit": 12,
+                    "fabolus_number": 334,
+                    "respon_number": 12,
+                    "userInfo": {
+                        "id": 1,
+                        "nickname": "申请昵称",
+                        "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+                    },
+                    "is_follow": true,
+                    "is_collect": false,
+                    "lasted_resp": "2020-07-09 17:40:32"
+                }
+            ],
+            "count": 3
+        },
+        "cats": {
+            "data": [
+                {
+                    "id": 1,
+                    "name": "赛事板块",
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
+                },
+                {
+                    "id": 2,
+                    "name": "生活板块",
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/13a7d3a14d1cb827.png",
+                }
+            ],
+            "count": 2
+        }
+    }
+}
+
+18. 精华页--精华帖子列表及系统公告（http://{{url}}/api/community/mess）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ sie
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "refine_posts": {
+            "data": [
+                {
+                    "title": "1231",
+                    "img": null,
+                    "created_at": "2020-06-16 14:21:45"
+                }
+            ],
+            "count": 1
+        },
+        "mess": {
+            "title": "测试公告1",
+            "content": "测试公告",
+            "created_at": "2020-05-13 10:55:20"
+        }
+    }
+}
+
+19. 我的关注列表（http://{{url}}/api/community/followings）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ uid           N                        用户id
+ sign	       Y	   N	        签名
+ type          Y           Y            1:关注列表  不为1粉丝列表
+ page
+ size
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 3,
+                "nickname": "昵称",
+                "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                "follow_time": "2020-07-21",
+                "is_follow": true
+            },
+            {
+                "id": 1,
+                "nickname": "申请昵称",
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "follow_time": "2020-07-21",
+                "is_follow": true
+            }
+        ],
+        "count": 2
+    }
+}
+
+20. 查看帖子详情（http://{{url}}/api/user/post/detail）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ size
+ id            Y           Y            帖子id
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "basic": {
+            "id": 1,
+            "user_id": 1,
+            "title": "999999",
+            "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+            "img": "https://t8.baidu.com/it/u=3571592872,3353494284&fm=79&app=86&size=h300&n=0&g=4n&f=jpeg?sec=1595922789&t=f6a691e56c290dff1a27ee34afbb2c88",
+            "created_at": "2020-06-16 13:11:19",
+            "hit": 12,
+            "fabolus_number": 327,
+            "respon_number": 12,
+            "collect_number": 0,
+            "userInfo": {
+                "id": 1,
+                "nickname": "申请昵称",
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+            },
+            "is_follow": true,
+            "is_collect": false,
+            "lasted_resp": "2020-07-09 17:40:32",
+            "is_fabolus": true,
+            "is_me": false,
+            "cat_name": "赛事板块",
+            "cat_id": 1
+        },
+        "comment": {
+            "data": [
+                {
+                    "content": "评论内容",
+                    "id": 1,
+                    "created_at": "2020-06-27 17:05:24",
+                    "fabolus_number": 0,
+                    "is_fabolus": false,
+                    "userInfo": {
+                        "id": 2,
+                        "mobile": "15670660962",
+                        "nickname": "etVII8",
+                        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                    },
+                    "is_follow": false,
+                    "respon_number": 0
+                },
+                {
+                    "content": "用户发表评论",
+                    "id": 4,
+                    "created_at": "2020-07-09 17:33:40",
+                    "fabolus_number": 0,
+                    "is_fabolus": false,
+                    "userInfo": {
+                        "id": 2,
+                        "mobile": "15670660962",
+                        "nickname": "etVII8",
+                        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                    },
+                    "is_follow": false,
+                    "respon_number": 0
+                }
+            ],
+            "count": 2
+        }
+    }
+}
+21. 查看帖子二级评论（http://{{url}}/api/user/post/childComments）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ sign	       Y	   N	        签名
+ page
+ size
+ comment_id    Y           Y            父评论id
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "fatherComment": {
+            "id": 64,
+            "parent_id": 18,
+            "parent_content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
+            "parent_type": 0,
+            "content": "dfsdfsdfds",
+            "created_at": "2020-07-27 11:38:08",
+            "fabolus_number": 0,
+            "is_fabolus": false,
+            "userInfo": {
+                "id": 4,
+                "mobile": "17343214246",
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
+            },
+            "is_follow": false,
+            "respon_number": 1,
+            "tuInfo": {
+                "id": 1,
+                "mobile": "13955255409",
+                "nickname": "申请昵称",
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+            }
+        },
+        "childComment": [
+            {
+                "id": 65,
+                "parent_id": 64,
+                "parent_content": "dfsdfsdfds",
+                "parent_type": 64,
+                "content": "sdfdssfdsfssdfs",
+                "created_at": "2020-07-27 11:38:22",
+                "fabolus_number": 0,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 4,
+                    "mobile": "17343214246",
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
+                },
+                "is_follow": false,
+                "respon_number": 0,
+                "tuInfo": {
+                    "id": 4,
+                    "mobile": "17343214246",
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png"
+                }
+            }
+        ],
+        "count": 1
+    }
+}
+22. 帖子操作（http://{{url}}/api/user/post/operate）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+  post_id       Y           Y           帖子id
+  comment_id    Y           Y           评论id
+  type          Y           Y           操作类型 1:点赞 2收藏 3举报
+  content       Y           Y           举报内容
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
+
+
+23. 帖子转载（http://{{url}}/api/user/post/reprint）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+  post_id        Y           Y           帖子id
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
+
+24. 帖子评论（http://{{url}}/api/user/post/comment）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ post_id        Y           Y           帖子id
+ comment_id     N                       评论id，无comment_id默认评论帖子
+ content        Y                       评论内容 64长度
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
+
+25. 发布帖子（http://{{url}}/api/user/post/add）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ title          Y                       帖子标题
+ cat_id         Y                       帖子分类
+ content        Y                       帖子内容，长度1024
+ is_save        Y                       是否保存草稿箱，0:否 1:是
+ pid            N                       帖子id
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "操作成功",
+    "data": null
+ }
+
+26. oss上传文件（http://{{url}}/api/user/ossUpload）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ file           Y                       上传图片
+ type           Y                       图片类型 可选：avatar, system, option, other
+
+ 返回结果
+ {
+    "code": 0,
+    "msg": "",
+    "data": {
+        "imgUrl": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/83c8860232c599e8.jpeg"
+    }
+ }
+
+
+27. 个人中心（http://{{url}}/api/user/myCenter）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ uid            N                       用户id
+ type           N                       1:帖子 2评论 3 收藏
+ page
+ size
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 2,
+        "nickname": "etVII8",
+        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+        "fansCount": 2,
+        "followingCount": 2,
+        "postCount": 4,
+        "postList": [
+            {
+                "id": 19,
+                "user_id": 2,
+                "title": "帖子标题2",
+                "content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-07-22 18:10:21",
+                "hit": 2,
+                "fabolus_number": 2,
+                "respon_number": 2,
+                "collect_number": 5,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-22 18:10:21",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "生活板块",
+                "cat_id": 2
+            },
+            {
+                "id": 5,
+                "user_id": 2,
+                "title": "帖子标题7777",
+                "content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-07-22 15:12:53",
+                "hit": 2,
+                "fabolus_number": 4,
+                "respon_number": 2,
+                "collect_number": 5,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-22 15:12:53",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "生活板块",
+                "cat_id": 2
+            },
+            {
+                "id": 3,
+                "user_id": 2,
+                "title": "标题1121",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": 0,
+                "fabolus_number": 0,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-09 17:09:13",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 2,
+                "user_id": 2,
+                "title": "1231",
+                "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-06-16 14:21:45",
+                "hit": 22,
+                "fabolus_number": 110,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-05 21:18:56",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            }
+        ],
+        "collectCount": 0,
+        "collectList": [
+             {
+                "content": "评论内容",
+                "id": 1,
+                "created_at": "2020-06-27 17:05:24",
+                "fabolus_number": 1,
+                "is_fabolus": true,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            }
+          ],
+        "commentCount": 0,
+        "commentsList": [],
+        "isMe": true
+    }
+}
+
+
+27. 关注列表（http://{{url}}/api/user/myFollowUserPosts）
+ 请求方式： GET
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称       是否必填	是否加入验签	参数说明
+ page           
+ size
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": null,
+                "user_id": null,
+                "title": "帖子标题2",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-07-22 15:12:53",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            },
+            {
+                "id": null,
+                "user_id": null,
+                "title": "标题1121",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            },
+            {
+                "id": null,
+                "user_id": null,
+                "title": "1231",
+                "content": null,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "created_at": "2020-06-16 14:21:45",
+                "hit": null,
+                "fabolus_number": null,
+                "respon_number": null,
+                "collect_number": null,
+                "userInfo": [],
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "",
+                "is_fablous": false
+            }
+        ],
+        "count": 3
+    }
+}
+
+
+27. 用户修改个人信息（http://{{url}}/api/user/edit-user）
+ 请求方式： POST
+ 是否登陆： true
+
+
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ photo              N                            头像
+ nickname           N                            昵称
+ mobile             N                            手机号
+ update_wx          N                            是否修改微信信息
+ wx_photo           N                            微信头像
+ wx_name            N                            微信名
+ third_wx_openid    N                            第三方id
+
+ 返回结果
+ {
+    {
+    "code": 0,
+    "msg": "",
+    "data": {
+        "id": 2,
+        "nickname": "etVII8",
+        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+        "mobile": "15670660962"
+    }
+}
+
+28. 退出登录（http://{{url}}/api/user/logout）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+
+ 返回结果
+ {
+    {
+    "code": 0,
+    "msg": "",
+    "data": null
+}
+
+28. 用户消息列表（http://{{url}}/api/user/logout）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ page
+ size
+
+ 返回结果
+type == 1  or type == 2
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "title": "测试公告1",
+                "content": "测试公告",
+                "status": 1,    //0:未读 1:已读
+                "admin_id": 1,
+                "created_at": "2020-05-13 10:55:20",
+                "updated_at": "2020-05-13 10:55:20",
+                "user_id": 2
+            }
+        ],
+        "count": 1
+    }
+}
+type == 3 
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "标题1121",
+                "content": "标题1121",
+                "post_id": 3,
+                "comment_id": 0,
+                "created_at": "2020-07-26 20:28:50"
+            },
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "1231",
+                "content": "1231",
+                "post_id": 2,
+                "comment_id": 0,
+                "created_at": "2020-07-26 11:54:46"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "用户发表评论12",
+                "post_id": 0,
+                "comment_id": 5,
+                "created_at": "2020-07-24 00:22:30"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "fsfasdfa",
+                "post_id": 0,
+                "comment_id": 2,
+                "created_at": "2020-07-24 00:22:01"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "评论内容",
+                "post_id": 0,
+                "comment_id": 1,
+                "created_at": "2020-07-24 00:20:17"
+            }
+        ],
+        "count": 5
+    }
+}
+type == 4
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "parent_id": 1,
+                "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "parent_type": 0,
+                "content": "评论内容",
+                "created_at": "2020-06-27 17:05:24",
+                "fabolus_number": 1,
+                "is_fabolus": true,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            },
+            {
+                "id": 15,
+                "parent_id": 8,
+                "parent_content": "post评论",
+                "parent_type": 8,
+                "content": "post评论给8评论1",
+                "created_at": "2020-07-23 23:53:23",
+                "fabolus_number": 0,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            }
+        ],
+        "count": 2
+    }
+}
+
+29. 用户消息详情（http://{{url}}/api/user/messInfo）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ mid               Y                            消息详情
+ 
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "title": "测试公告1",
+        "content": "测试公告",
+        "created_at": "2020-05-13 10:55:20"
+    }
+}
+
+29. 用户草稿箱（http://{{url}}/api/user/drafts）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ page                                          
+ size
+
+ 返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 2,
+                "user_id": 2,
+                "title": "1231",
+                "status": 5,
+                "is_top": 1,
+                "content": "是段落分明撒了快递放那点上课；f\n\t\t\t\t\t\t\t\t",
+                "remark": "",
+                "hit": 22,
+                "fabolus_number": 109,
+                "created_at": "2020-06-16 14:21:45",
+                "updated_at": "2020-06-23 17:04:46",
+                "is_reprint": 0,
+                "respon_number": 2,
+                "img": "",
+                "cat_id": 1,
+                "is_refine": 1,
+                "collect_number": 1
+            }
+        ],
+        "count": 1
+    }
+}
+
+29. 分类帖子列表（http://{{url}}/api/user/postCat）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ cat_id            Y                            分类id
+ type              N                             1:精华 0:全部
+
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "postList": [
+            {
+                "id": 37,
+                "user_id": 4,
+                "title": "所发生的电风扇",
+                "content": "[object Object]",
+                "img": null,
+                "created_at": "2020-07-27 14:27:53",
+                "hit": 0,
+                "fabolus_number": 1,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 4,
+                    "nickname": "cokPlM",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/17d12b79eea26287.png"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-27 14:27:53",
+                "is_fabolus": false,
+                "is_me": false,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 32,
+                "user_id": 2,
+                "title": "标题123456",
+                "content": "内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456内容123456",
+                "img": null,
+                "created_at": "2020-07-27 13:18:35",
+                "hit": 0,
+                "fabolus_number": 0,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-27 13:18:35",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 3,
+                "user_id": 2,
+                "title": "标题1121",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=996d231db12b916ba1a058856b6f959a&imgtype=0&src=http%3A%2F%2Ft8.baidu.com%2Fit%2Fu%3D1484500186%2C1503043093%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D1280%26h%3D853",
+                "created_at": "2020-07-09 17:09:13",
+                "hit": 0,
+                "fabolus_number": 1,
+                "respon_number": 2,
+                "collect_number": 1,
+                "userInfo": {
+                    "id": 2,
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-07-26 20:47:43",
+                "is_fabolus": false,
+                "is_me": true,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            },
+            {
+                "id": 1,
+                "user_id": 1,
+                "title": "999999",
+                "content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "img": "https://t8.baidu.com/it/u=3571592872,3353494284&fm=79&app=86&size=h300&n=0&g=4n&f=jpeg?sec=1595922789&t=f6a691e56c290dff1a27ee34afbb2c88",
+                "created_at": "2020-06-16 13:11:19",
+                "hit": 12,
+                "fabolus_number": 328,
+                "respon_number": 27,
+                "collect_number": 1,
+                "userInfo": {
+                    "id": 1,
+                    "nickname": "申请昵称",
+                    "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg"
+                },
+                "is_follow": true,
+                "is_collect": true,
+                "lasted_resp": "2020-07-24 00:14:26",
+                "is_fabolus": false,
+                "is_me": false,
+                "cat_name": "赛事板块",
+                "cat_id": 1
+            }
+        ],
+        "pcount": 4,
+        "catInfo": {
+            "imgs": [
+                {
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
+                    "url": "www.baidu.com"
+                },
+                {
+                    "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
+                    "url": "www.baidu.com"
+                }
+            ],
+            "id": 1,
+            "name": "赛事板块",
+            "annoucement": [
+                {
+                    "id": 1,
+                    "title": "公告标题",
+                    "content": "公告内容",
+                    "url": "baidu.com"
+                },
+                {
+                    "id": 2,
+                    "title": "标题2",
+                    "content": "是否撒的方式打发撒风",
+                    "url": null
+                }
+            ]
+        }
+    }
+}
+30 消息中心（http://{{url}}/api/user/messageCenter）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ type              N                            消息类型 1:我的通知 2:系统消息 3:赞我的 4:回复我的
+
+
+ type == 1  or type == 2
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "title": "测试标题",
+                "content": "你的帖子未通过审核，点击重新编辑",
+                "status": 0,
+                "admin_id": 1,
+                "created_at": "2020-05-13 10:55:20",
+                "updated_at": "2020-05-13 10:55:20",
+                "user_id": 2,
+                "type": 1,
+                "post_id": 1,
+                "comment_id": 0
+            }
+        ],
+        "count": 1
+    }
+}
+type == 3 
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "标题1121",
+                "content": "标题1121",
+                "post_id": 3,
+                "comment_id": 0,
+                "created_at": "2020-07-26 20:28:50"
+            },
+            {
+                "uid": 4,
+                "nickname": "cokPlM",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/747aed148822402a.png",
+                "title": "1231",
+                "content": "1231",
+                "post_id": 2,
+                "comment_id": 0,
+                "created_at": "2020-07-26 11:54:46"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "用户发表评论12",
+                "post_id": 0,
+                "comment_id": 5,
+                "created_at": "2020-07-24 00:22:30"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "fsfasdfa",
+                "post_id": 0,
+                "comment_id": 2,
+                "created_at": "2020-07-24 00:22:01"
+            },
+            {
+                "uid": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "title": "",
+                "content": "评论内容",
+                "post_id": 0,
+                "comment_id": 1,
+                "created_at": "2020-07-24 00:20:17"
+            }
+        ],
+        "count": 5
+    }
+}
+type == 4
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "parent_id": 1,
+                "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "parent_type": 0,
+                "content": "评论内容",
+                "created_at": "2020-06-27 17:05:24",
+                "fabolus_number": 1,
+                "is_fabolus": true,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            },
+            {
+                "id": 15,
+                "parent_id": 8,
+                "parent_content": "post评论",
+                "parent_type": 8,
+                "content": "post评论给8评论1",
+                "created_at": "2020-07-23 23:53:23",
+                "fabolus_number": 0,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 2,
+                    "mobile": "15670660962",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+                },
+                "is_follow": false,
+                "respon_number": 0
+            }
+        ],
+        "count": 2
+    }
+}
+
+31 消息数量（http://{{url}}/api/user/messageCount）
+ 请求方式： GET
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ type              N                            消息类型 1:我的通知 2:系统消息 3:赞我的 4:回复我的
+
+
+ {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "total": 10,
+        "read": "3",
+        "unread": "7"
+    }
+}
+
+32 用户反馈（http://{{url}}/api/user/userFeedBack）
+ 请求方式： POST
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ content            Y                           反馈内容
+ mobile             N                           用户手机号 不填可默认
+
+
+{
+    "code": 0,
+    "msg": "ok",
+    "data": null
+}
+
+33 评论详情（http://{{url}}/api/user/commentInfo）
+ 请求方式： POST
+ 是否登陆： true
+
+ 请求参数：
+ 参数名称          是否必填	是否加入验签	参数说明
+ comment_id         Y                           评论id
+
+
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 1,
+        "parent_id": 1,
+        "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+        "parent_type": 0,
+        "content": "评论内容",
+        "created_at": "2020-06-27 17:05:24",
+        "fabolus_number": 1,
+        "is_fabolus": true,
+        "userInfo": {
+            "id": 2,
+            "mobile": "15670660962",
+            "nickname": "etVII8",
+            "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+        },
+        "is_follow": false,
+        "respon_number": 0
+    }
+}
