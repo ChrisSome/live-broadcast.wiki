@@ -1,4 +1,4 @@
-14. 获取用户评论列表（http://{{url}}/api/user/comment/getList）
+获取用户评论列表（http://{{url}}/api/user/comment/getList）
  请求方式： POST
  是否登陆： true
 
@@ -71,7 +71,7 @@
 }
 
 
-15. 用户删除评论（http://{{url}}/api/user/post/del）
+ 用户删除评论（http://{{url}}/api/user/post/del）
  请求方式： POST
  是否登陆： true
 
