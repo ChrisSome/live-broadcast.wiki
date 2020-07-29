@@ -110,6 +110,7 @@
     }
 
 3 用户收藏帖子列表（http://{{url}}/api/user/userOperate/posts）
+
 请求方式： POST
 是否登陆： true
 
@@ -160,6 +161,7 @@
     }
 
 4 用户被点赞帖子及评论列表（http://{{url}}/api/user/userOperate/fabolus）
+
 请求方式： POST
 是否登陆： true
 
@@ -194,6 +196,8 @@
     }
 
 5 回复我的列表（http://{{url}}/api/user/user/replyComments）
+
+
 请求方式： POST
 是否登陆： true
 
@@ -236,6 +240,7 @@
 ———————-社区中心——————————–
 
 6 精华页--置顶帖子及分类列表（http://{{url}}/api/community/pList）
+
 请求方式： GET
 是否登陆： true
 
@@ -332,6 +337,7 @@
 }
 
 7 精华页--精华帖子列表及系统公告（http://{{url}}/api/community/mess）
+
 请求方式： GET
 是否登陆： true
 
@@ -366,6 +372,7 @@ sie
     }
 
 8 我的关注列表（http://{{url}}/api/community/followings）
+
 请求方式： GET
 是否登陆： true
 
@@ -405,6 +412,7 @@ sie
     }
 
 9 查看帖子详情（http://{{url}}/api/user/post/detail）
+
 请求方式： POST
 是否登陆： true
 
@@ -485,6 +493,7 @@ sie
     }
 
 10 查看帖子二级评论（http://{{url}}/api/user/post/childComments）
+
 请求方式： GET
 是否登陆： true
 
@@ -557,6 +566,7 @@ sie
     }
 
 11 帖子操作（http://{{url}}/api/user/post/operate）
+
 请求方式： POST
 是否登陆： true
 
@@ -578,6 +588,7 @@ sie
     }
 
 12 帖子转载（http://{{url}}/api/user/post/reprint）
+
 请求方式： POST
 是否登陆： true
 
@@ -595,6 +606,7 @@ sie
     }
 
 13 帖子评论（http://{{url}}/api/user/post/comment）
+
 请求方式： POST
 是否登陆： true
 
@@ -637,6 +649,7 @@ sie
     }
 
 15 oss上传文件（http://{{url}}/api/user/ossUpload）
+
 请求方式： POST
 是否登陆： true
 
@@ -657,6 +670,7 @@ sie
     }
 
 16 个人中心（http://{{url}}/api/user/myCenter）
+
 请求方式： GET
 是否登陆： true
 
@@ -803,6 +817,7 @@ sie
     }
 
 17 关注列表（http://{{url}}/api/user/myFollowUserPosts）
+
 请求方式： GET
 是否登陆： true
 
@@ -876,6 +891,7 @@ sie
     }
 
 18 用户修改个人信息（http://{{url}}/api/user/edit-user）
+
 请求方式： POST
 是否登陆： true
 
@@ -905,6 +921,7 @@ sie
     }
 
 19 退出登录（http://{{url}}/api/user/logout）
+
 请求方式： GET
 是否登陆： true
 
@@ -921,6 +938,7 @@ sie
     }
 
 20 用户消息列表（http://{{url}}/api/user/logout）
+
 请求方式： GET
 是否登陆： true
 
@@ -1058,6 +1076,7 @@ sie
     }
 
 21 用户消息详情（http://{{url}}/api/user/messInfo）
+
 请求方式： GET
 是否登陆： true
 
@@ -1079,6 +1098,7 @@ sie
 }
 
 22 用户草稿箱（http://{{url}}/api/user/drafts）
+
 请求方式： GET
 是否登陆： true
 
@@ -1120,6 +1140,7 @@ sie
     }
 
 23 分类帖子列表（http://{{url}}/api/user/postCat）
+
 请求方式： GET
 是否登陆： true
 
@@ -1266,6 +1287,7 @@ sie
     }
 
 24 消息中心（http://{{url}}/api/user/messageCenter）
+
 请求方式： GET
 是否登陆： true
 
