@@ -595,6 +595,7 @@
  post_id        Y           Y           帖子id
  comment_id     N                       评论id，无comment_id默认评论帖子
  content        Y                       评论内容 64长度
+ top_comment_id N                       一级评论id
 
  返回结果
  {
