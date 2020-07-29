@@ -1503,28 +1503,3 @@ sie
     "respon_number": 0
     }
     }
-
-27 （{{url}}/api/user/messageCount）
-
-请求方式： GET
-是否登陆： true
-
-请求参数：
-|参数名称    |是否必填	|是否加入验签	|参数说明             |
-|-----------|---------|-------------|-------------------|
-
-返回结果：
-    
-    {
-    "code": 0,
-    "msg": "ok",
-    "data": {
-        "total": 2,
-        "types": {
-            "user_message:type_4": "0",
-            "user_message:type_1": "0",
-            "user_message:type_2": "0",
-            "user_message:type_3": "2"
-        }
-    }
-    }
