@@ -73,8 +73,7 @@
                 "id":2,
                 "nickname":"etVII8",
                 "photo":"",
-            },
- 
+            }
         }
     }
 }
