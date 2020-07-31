@@ -62,12 +62,19 @@
         "data":{
             "sender_user_info":{
                 "id":2,
-                "nickname":"etVII8"
+                "nickname":"etVII8",
+                "photo":"",
             },
             "message_info":{
                 "id":37,
                 "content":"发表内容"
-            }
+            },
+            "at_user_info":{
+                "id":2,
+                "nickname":"etVII8",
+                "photo":"",
+            },
+ 
         }
     }
 }
