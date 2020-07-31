@@ -16,3 +16,21 @@
     }
  }
 
+2. 进入聊天室（ws://8.210.195.192:9504?token=a90398e116e5fc9dc48e7dccd27676c6）
+
+ 请求方式： POST
+ 是否登陆： true
+ 请求参数：
+ 参数名称    是否必填	参数说明
+ token      Y           用户token
+ roomId     Y           房间/比赛编号                 
+返回结果 
+ {
+    "code": 200,
+    "msg": "连接成功",
+    "data": {
+        "fd": 1,
+        "mid": "gnAwTOcZQerqgeH"
+    }
+ }
+
