@@ -1,4 +1,4 @@
-1. 进入房间（ws://8.210.195.192:9504?token=a90398e116e5fc9dc48e7dccd27676c6&roomId=2）
+1. 进入房间（ws://8.210.195.192:9504?token=a90398e116e5fc9dc48e7dccd27676c6）
 
  请求方式： POST
  是否登陆： true
@@ -9,26 +9,10 @@
 返回结果 
  {
     "code": 200,
-    "msg": "ok",
+    "msg": "连接成功",
     "data": {
-        "msgType": "info",
-        "msgContent": 
-          {
-                "fd": 1,
-                "mid": gnAwTOcZQerqgeH,
-                "id": 2,
-                "nickname": "etVII8",
-                "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",       
-            },
-         "uOnline": [
-                {
-                    "fd": 1,
-                    "mid": gnAwTOcZQerqgeH,
-                    "id": 2,
-                    "nickname": "etVII8",
-                    "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",       
-                }
-            ]
+        "fd": 1,
+        "mid": "gnAwTOcZQerqgeH"
     }
  }
 
