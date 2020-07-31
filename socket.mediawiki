@@ -43,3 +43,29 @@
     }
  }
 
+3. 发送聊天（ws://8.210.195.192:9504?token=a90398e116e5fc9dc48e7dccd27676c6）
+
+ 请求方式： POST
+ 是否登陆： true
+ 请求参数：
+ 参数名称    是否必填	参数说明
+ {"params":{"content":"发送消息","roomId":1,"type":"text","at_user_id":2}, "event":"broadcast-roomBroadcast"}
+             
+返回结果 
+ {
+    "code":200,
+    "msg":"连接成功",
+    "data":{
+        "event":"broadcast-roomBroadcast",
+        "data":{
+            "sender_user_info":{
+                "id":2,
+                "nickname":"etVII8"
+            },
+            "message_info":{
+                "id":37,
+                "content":"发表内容"
+            }
+        }
+    }
+}
