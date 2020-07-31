@@ -50,7 +50,6 @@
  请求参数：
  参数名称    是否必填	参数说明
  token      Y           用户token
-
  {"params":{"content":"发送消息","roomId":1,"type":"text","at_user_id":2}, "event":"broadcast-roomBroadcast"}
              
 返回结果
