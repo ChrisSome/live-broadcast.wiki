@@ -77,3 +77,18 @@
         }
     }
 }
+
+
+4. 退出聊天室
+ 
+ 请求参数：
+ 
+ {"params":{"roomId":2,"match_id":1}, "event":"match-leave"}               
+返回结果 
+ {
+    "code": 200,
+    "msg": "连接成功",
+    "data": {
+        "event": "match-enter",
+    }
+ }
