@@ -24,7 +24,7 @@
  参数名称    是否必填	参数说明
  token      Y           用户token
  roomId     Y           房间/比赛编号  
- {"params":{"mid":2,"match_id":1}, "event":"match-enter"}               
+ {"params":{"roomId":2,"mid":2,"match_id":1}, "event":"match-enter"}               
 返回结果 
  {
     "code": 200,
@@ -77,18 +77,3 @@
         }
     }
 }
-
-
-4. 退出聊天室
- 
- 请求参数：
- 
- {"params":{"roomId":2,"match_id":1}, "event":"match-leave"}               
-返回结果 
- {
-    "code": 200,
-    "msg": "连接成功",
-    "data": {
-        "event": "match-enter",
-    }
- }
