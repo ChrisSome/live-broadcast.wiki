@@ -1503,3 +1503,41 @@ sie
     "respon_number": 0
     }
     }
+
+26 用户登录（{{url}}/api/user/doLogin）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+|参数名称 |是否必填	|是否加入验签	|参数说明|
+|---------|--------|------------|------------------------------------------|
+|mobile   |Y       |            |登录手机号|
+|code     |Y       |            |手机验证码|
+|cid      |Y       |            |登录手机号|
+返回结果：
+
+    {
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "id": 2,
+        "mobile": "15670660962",
+        "nickname": "etVII8",
+        "password_hash": null,
+        "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+        "wx_photo": "",
+        "wx_name": "",
+        "third_wx_openid": "",
+        "sign_at": "2020-07-31 13:58:27",
+        "status": 1,
+        "is_online": 0,
+        "created_at": "2020-06-23 17:36:55",
+        "updated_at": "2020-06-23 17:36:55",
+        "pre_nickname": "123",
+        "pre_photo": "http://tupian.qqw21.com/article/UploadPic/2020-6/2020622256230483.jpg",
+        "pre_status": 1,
+        "pre_mobile": "15670660963",
+        "token": "8de09e5939103345cefe2d4f3245a5f9"
+    }
+}
