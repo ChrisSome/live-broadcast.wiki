@@ -1542,7 +1542,7 @@ sie
     }
 }
 
-29 用户反馈（{{url}}/api/user/userSetting）
+29 用户设置（{{url}}/api/user/userSetting）
 
 请求方式： POST
 是否登陆： true
