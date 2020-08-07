@@ -1504,7 +1504,7 @@ sie
     }
     }
 
-26 用户登录（{{url}}/api/user/doLogin）
+28 用户登录（{{url}}/api/user/doLogin）
 
 请求方式： GET
 是否登陆： true
@@ -1541,3 +1541,26 @@ sie
         "token": "8de09e5939103345cefe2d4f3245a5f9"
     }
 }
+
+29 用户反馈（{{url}}/api/user/userSetting）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+|goatNotice    |Y        |             |进球提示音     0/1   |
+|goatPopup     |Y        |             |进球弹框|
+|redCardNotice |Y        |             |红牌提示音|
+|followUser    |Y        |             |关注用户提示|
+|followMatch   |Y        |             |关注比赛提示|
+|nightModel    |Y        |             |夜间模式|
+
+返回结果：
+    
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
