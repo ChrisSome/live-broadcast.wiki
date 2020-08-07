@@ -1538,7 +1538,19 @@ sie
         "pre_photo": "http://tupian.qqw21.com/article/UploadPic/2020-6/2020622256230483.jpg",
         "pre_status": 1,
         "pre_mobile": "15670660963",
-        "token": "8de09e5939103345cefe2d4f3245a5f9"
+        "token": "8de09e5939103345cefe2d4f3245a5f9",
+        "userSetting": {
+            "id": 7,
+            "user_id": 25,
+            "goatNotice": 0,
+            "goatPopup": 0,
+            "created_at": "2020-08-08 00:46:36",
+            "updated_at": "2020-08-08 00:46:36",
+            "redCardNotice": 0,
+            "followUser": 1,
+            "followMatch": 0,
+            "nightModel": 0
+        },
     }
 }
 
