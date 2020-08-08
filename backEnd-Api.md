@@ -636,9 +636,10 @@ sie
 |--------------|----------|-------------|-------------------------|
 |title         |Y         |             |帖子标题                  |
 |cat_id        |Y         |             |帖子分类                  |
-|content       |Y         |             |帖子内容，长度1024        |
-|is_save       |Y         |             |是否保存草稿箱，0:否 1:是  |
+|content       |Y         |             |帖子内容，长度1024         |
+|is_save       |Y         |             |是否保存草稿箱，0:否 1:是   |
 |pid           |N         |             |帖子id                    |
+|imgs          |N         |             |帖子配图 json化数组         |
 
 返回结果
 
@@ -901,10 +902,6 @@ sie
 |photo            |N          |            |头像            |
 |nickname         |N          |            |昵称            |
 |mobile           |N          |            |手机号          |
-|update_wx        |N          |            |是否修改微信信息 |
-|wx_photo         |N          |            |微信头像        |
-|wx_name          |N          |            |微信名          |
-|third_wx_openid  |N          |            |第三方id        |
 
 返回结果
 
@@ -1485,23 +1482,23 @@ sie
     "code": 0,
     "msg": "ok",
     "data": {
-    "id": 1,
-    "parent_id": 1,
-    "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
-    "parent_type": 0,
-    "content": "评论内容",
-    "created_at": "2020-06-27 17:05:24",
-    "fabolus_number": 1,
-    "is_fabolus": true,
-    "userInfo": {
-        "id": 2,
-        "mobile": "15670660962",
-        "nickname": "etVII8",
-        "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
-    },
-    "is_follow": false,
-    "respon_number": 0
-    }
+        "id": 1,
+        "parent_id": 1,
+        "parent_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+        "parent_type": 0,
+        "content": "评论内容",
+        "created_at": "2020-06-27 17:05:24",
+        "fabolus_number": 1,
+        "is_fabolus": true,
+        "userInfo": {
+            "id": 2,
+            "mobile": "15670660962",
+            "nickname": "etVII8",
+            "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+        },
+        "is_follow": false,
+        "respon_number": 0
+        }
     }
 
 28 用户登录（{{url}}/api/user/doLogin）
@@ -1575,4 +1572,27 @@ sie
     "code": 0,
     "msg": "ok",
     "data": null
+    }
+
+30 三方登录（{{url}}/api/user/thirdLogin）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+|access_token  |Y        |             |access_token |
+|open_id       |Y        |             |open_id|
+
+返回结果：
+    
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+            "wx_photo":"",
+            "wx_name": "",
+            "third_wx_openid": "",  //base64加密
+        }
     }
