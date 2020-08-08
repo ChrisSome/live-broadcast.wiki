@@ -1615,7 +1615,7 @@ sie
 31 热更新（{{url}}/api/system/hotreload）
 
 请求方式： POST
-是否登陆： true
+是否登陆： false
 
 请求参数：
 |参数名称       |是否必填   |是否加入验签   |参数说明            |
@@ -1623,8 +1623,8 @@ sie
 |package_name  |Y        |             |包名 |
 
 返回结果：
-
-{
+    
+    {
     "code": 0,
     "msg": "ok",
     "data": {
@@ -1637,4 +1637,5 @@ sie
             "created_at": "2020-07-26 12:16:56"
         }
     }
-}
+    }
+
