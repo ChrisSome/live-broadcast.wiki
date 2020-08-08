@@ -1593,6 +1593,6 @@ sie
     "data": {
             "wx_photo":"",
             "wx_name": "",
-            "third_wx_openid": "",  //base64加密
+            "third_wx_unionid": "",  //base64加密
         }
     }
