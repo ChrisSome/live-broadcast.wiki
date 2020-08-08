@@ -89,7 +89,7 @@
     "data": null
     }
 
-用户关注/取消关注（{{url}}/api/user/user/follow）
+3 用户关注/取消关注（{{url}}/api/user/user/follow）
 
 请求方式： POST
 是否登陆： true
@@ -380,10 +380,8 @@ sie
 |参数名称      |是否必填	|是否加入验签	 |参数说明                 |
 |-------------|-----------|-------------|-------------------------|
 |uid          |N          |              |用户id                  |
-|sign	      |Y	       |N	         |签名                    |
+|sign	      |Y	  |N	         |签名                    |
 |type         |Y           |Y            |1:关注列表  不为1粉丝列表 |
-|page         |            |             |                       |
-|size         |            |             |                       |
 
 返回结果 
 
@@ -397,14 +395,16 @@ sie
             "nickname": "昵称",
             "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
             "follow_time": "2020-07-21",
-            "is_follow": true
+            "is_follow": true，
+            "is_me":true,
         },
         {
             "id": 1,
             "nickname": "申请昵称",
             "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
             "follow_time": "2020-07-21",
-            "is_follow": true
+            "is_follow": true,
+            "is_me" : false
         }
     ],
     "count": 2
