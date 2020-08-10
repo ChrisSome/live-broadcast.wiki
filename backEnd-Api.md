@@ -1620,7 +1620,7 @@ sie
 请求参数：
 |参数名称       |是否必填   |是否加入验签   |参数说明            |
 |--------------|---------|-------------|-------------------|
-|package_name  |Y        |             |包名 |
+|package_name  |Y        |             |包名                |
 
 返回结果：
     
@@ -1638,4 +1638,24 @@ sie
         }
     }
     }
+
+32 广告页（{{url}}/api/system/adImgs）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+
+返回结果：
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e1023d520f507.jpg",
+        "url": "https://www.baidu.com",
+        "countDown": 3
+    }
+}
 
