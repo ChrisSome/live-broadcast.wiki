@@ -1650,13 +1650,13 @@ sie
 
 返回结果：
 
-{
+    {
     "code": 0,
     "msg": "ok",
     "data": {
-        "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e1023d520f507.jpg",
-        "url": "https://www.baidu.com",
-        "countDown": 3
+                "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e1023d520f507.jpg",
+                "url": "https://www.baidu.com",
+                "countDown": 3
+        }
     }
-}
 
