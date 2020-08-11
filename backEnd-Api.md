@@ -1660,3 +1660,28 @@ sie
         }
     }
 
+33 广告（{{url}}/api/system/advertisement）
+
+请求方式： POST
+是否登陆： false
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+|cat_id        |Y        |             |分类名              |
+
+返回结果：
+    
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        {
+            "id": 3,
+            "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e10",
+            "cat_id": 1,
+            "status": 1,
+            "url": "www.baidu.com"
+        }
+    }
+    }
