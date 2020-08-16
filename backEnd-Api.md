@@ -1685,3 +1685,28 @@ sie
         }
     }
     }
+
+33 比赛列表（{{url}}/api/footBall/getMatchList）
+
+请求方式： GET
+是否登陆： false
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+
+返回结果：
+    
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        {
+            "id": 3,
+            "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e10",
+            "cat_id": 1,
+            "status": 1,
+            "url": "www.baidu.com"
+        }
+    }
+    }
