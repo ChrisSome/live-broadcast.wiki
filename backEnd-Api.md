@@ -1728,3 +1728,396 @@ sie
     "msg": "ok",
     "data": null
 }
+
+34 用户关注赛事列表（{{url}}/api/footBall/competitionList）
+
+请求方式： POST
+是否登陆： YES
+
+请求参数：
+|参数名称       |是否必填   |是否加入验签   |参数说明            |
+|--------------|---------|-------------|-------------------|
+
+返回结果：
+    
+   {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "hot": [
+            {
+                "competition_id": 45,
+                "short_name_zh": "欧洲杯",
+                "is_notice": false
+            },
+            {
+                "competition_id": 47,
+                "short_name_zh": "欧联杯",
+                "is_notice": false
+            }
+        ],
+        "A": [
+            {
+                "competition_id": 3099,
+                "short_name_zh": "澳威北后备",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1961,
+                "short_name_zh": "澳黄后备",
+                "is_notice": false
+            },
+            {
+                "competition_id": 3109,
+                "short_name_zh": "澳昆后备",
+                "is_notice": false
+            },
+            {
+                "competition_id": 598,
+                "short_name_zh": "澳昆超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1858,
+                "short_name_zh": "澳昆U20",
+                "is_notice": false
+            },
+            {
+                "competition_id": 3083,
+                "short_name_zh": "澳达超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1878,
+                "short_name_zh": "澳威北超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 2996,
+                "short_name_zh": "澳阳超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1869,
+                "short_name_zh": "澳西甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 730,
+                "short_name_zh": "埃及超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 3014,
+                "short_name_zh": "爱沙U19",
+                "is_notice": false
+            },
+            {
+                "competition_id": 228,
+                "short_name_zh": "爱超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 221,
+                "short_name_zh": "奥丙西",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1726,
+                "short_name_zh": "奥丁",
+                "is_notice": false
+            },
+            {
+                "competition_id": 229,
+                "short_name_zh": "爱甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1759,
+                "short_name_zh": "爱尔高联",
+                "is_notice": false
+            }
+        ],
+        "B": [
+            {
+                "competition_id": 447,
+                "short_name_zh": "巴波联",
+                "is_notice": false
+            },
+            {
+                "competition_id": 178,
+                "short_name_zh": "比U21",
+                "is_notice": false
+            },
+            {
+                "competition_id": 282,
+                "short_name_zh": "冰岛乙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1782,
+                "short_name_zh": "冰岛U19",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1985,
+                "short_name_zh": "1985",
+                "is_notice": false
+            },
+            {
+                "competition_id": 284,
+                "short_name_zh": "冰岛杯",
+                "is_notice": false
+            },
+            {
+                "competition_id": 469,
+                "short_name_zh": "巴拉甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 436,
+                "short_name_zh": "巴西乙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1821,
+                "short_name_zh": "巴丙",
+                "is_notice": false
+            }
+        ],
+        "D": [
+            {
+                "competition_id": 1675,
+                "short_name_zh": "德堡州联",
+                "is_notice": false
+            }
+        ],
+        "E": [
+            {
+                "competition_id": 238,
+                "short_name_zh": "俄超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 478,
+                "short_name_zh": "厄瓜甲秋",
+                "is_notice": false
+            }
+        ],
+        "F": [
+            {
+                "competition_id": 195,
+                "short_name_zh": "芬超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1940,
+                "short_name_zh": "芬丙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1816,
+                "short_name_zh": "法戊",
+                "is_notice": false
+            }
+        ],
+        "G": [
+            {
+                "competition_id": 486,
+                "short_name_zh": "哥斯甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 385,
+                "short_name_zh": "格鲁甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 386,
+                "short_name_zh": "格鲁乙",
+                "is_notice": false
+            }
+        ],
+        "H": [
+            {
+                "competition_id": 356,
+                "short_name_zh": "哈萨超",
+                "is_notice": false
+            }
+        ],
+        "J": [
+            {
+                "competition_id": 2984,
+                "short_name_zh": "加拿职",
+                "is_notice": false
+            }
+        ],
+        "K": [
+            {
+                "competition_id": 1785,
+                "short_name_zh": "卡塔乙",
+                "is_notice": false
+            }
+        ],
+        "L": [
+            {
+                "competition_id": 2979,
+                "short_name_zh": "老挝超",
+                "is_notice": false
+            }
+        ],
+        "M": [
+            {
+                "competition_id": 2115,
+                "short_name_zh": "墨女超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 458,
+                "short_name_zh": "美乙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 465,
+                "short_name_zh": "墨西超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 2846,
+                "short_name_zh": "蒙古超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 471,
+                "short_name_zh": "秘鲁甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 721,
+                "short_name_zh": "摩洛超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 466,
+                "short_name_zh": "墨西乙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1929,
+                "short_name_zh": "美超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 457,
+                "short_name_zh": "美职业",
+                "is_notice": false
+            }
+        ],
+        "N": [
+            {
+                "competition_id": 717,
+                "short_name_zh": "南非甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 716,
+                "short_name_zh": "南非超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 202,
+                "short_name_zh": "挪甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 203,
+                "short_name_zh": "挪乙",
+                "is_notice": false
+            }
+        ],
+        "O": [
+            {
+                "competition_id": 53,
+                "short_name_zh": "欧青U19",
+                "is_notice": true
+            }
+        ],
+        "Q": [
+            {
+                "competition_id": 24,
+                "short_name_zh": "球会友谊",
+                "is_notice": true
+            }
+        ],
+        "R": [
+            {
+                "competition_id": 185,
+                "short_name_zh": "瑞典超甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 187,
+                "short_name_zh": "瑞典乙",
+                "is_notice": false
+            },
+            {
+                "competition_id": 192,
+                "short_name_zh": "瑞典杯",
+                "is_notice": false
+            },
+            {
+                "competition_id": 226,
+                "short_name_zh": "瑞士甲",
+                "is_notice": false
+            }
+        ],
+        "S": [
+            {
+                "competition_id": 3121,
+                "short_name_zh": "斯里总统杯",
+                "is_notice": false
+            },
+            {
+                "competition_id": 277,
+                "short_name_zh": "斯伐杯",
+                "is_notice": false
+            }
+        ],
+        "W": [
+            {
+                "competition_id": 674,
+                "short_name_zh": "乌兹超",
+                "is_notice": false
+            },
+            {
+                "competition_id": 1736,
+                "short_name_zh": "乌拉乙",
+                "is_notice": false
+            }
+        ],
+        "X": [
+            {
+                "competition_id": 120,
+                "short_name_zh": "西甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 126,
+                "short_name_zh": "西超杯",
+                "is_notice": false
+            }
+        ],
+        "Y": [
+            {
+                "competition_id": 1788,
+                "short_name_zh": "印尼甲",
+                "is_notice": false
+            },
+            {
+                "competition_id": 625,
+                "short_name_zh": "伊朗甲",
+                "is_notice": false
+            }
+        ]
+    }
+}
