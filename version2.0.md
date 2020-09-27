@@ -157,3 +157,94 @@
         "users": []
     }
 }
+
+# 资讯
+1 主题栏（{{url}}/api/information/titleBar）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明 |
+|--------   |--------  |----------|--------|
+| key_word |N       |  N	  |关键字    |
+
+返回结果 
+
+{
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "competition_id": 356,
+            "short_name_zh": "头条",
+            "type": 1
+        },
+        {
+            "competition_id": 542,
+            "short_name_Zh": "中超",
+            "type": 0
+        },
+        {
+            "competition_id": 46,
+            "short_name_Zh": "欧冠杯",
+            "type": 0
+        },
+        {
+            "competition_id": 491,
+            "short_name_Zh": "亚冠杯",
+            "type": 0
+        },
+        {
+            "competition_id": 491,
+            "short_name_Zh": "亚冠杯",
+            "type": 0
+        },
+        {
+            "competition_id": 45,
+            "short_name_Zh": "欧洲杯",
+            "type": 0
+        },
+        {
+            "competition_id": 120,
+            "short_name_Zh": "西甲",
+            "type": 0
+        },
+        {
+            "competition_id": 129,
+            "short_name_Zh": "德甲",
+            "type": 0
+        },
+        {
+            "competition_id": 142,
+            "short_name_Zh": "法甲",
+            "type": 0
+        },
+        {
+            "competition_id": 108,
+            "short_name_Zh": "意甲",
+            "type": 0
+        },
+        {
+            "competition_id": 567,
+            "short_name_Zh": "日职联",
+            "type": 0
+        },
+        {
+            "competition_id": 590,
+            "short_name_Zh": "澳超",
+            "type": 0
+        },
+        {
+            "competition_id": 491,
+            "short_name_Zh": "亚冠杯",
+            "type": 0
+        },
+        {
+            "competition_id": 491,
+            "short_name_Zh": "亚冠杯",
+            "type": 0
+        }
+    ]
+}
