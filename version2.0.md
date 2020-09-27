@@ -260,7 +260,8 @@
 |--------   |--------  |----------|--------|
 | key_word |N       |  N	  |关键字    |
 
-返回结果
+返回结果 
+
     {
     "code": 0,
     "msg": "ok",
@@ -290,7 +291,7 @@
                 "competition_color": null,
                 "match_time": "18:00",
                 "format_match_time": "2020-09-27 18:00",
-                "user_num": 32,
+                "user_num": 47,
                 "match_id": 3295838,
                 "is_start": false,
                 "status_id": 1,
@@ -317,7 +318,7 @@
                 "competition_color": null,
                 "match_time": "20:15",
                 "format_match_time": "2020-09-27 20:15",
-                "user_num": 41,
+                "user_num": 31,
                 "match_id": 3295842,
                 "is_start": false,
                 "status_id": 1,
@@ -342,8 +343,8 @@
                     "respon_number": 0,
                     "hit": 0,
                     "fabolus_number": 0,
-                    "getCompetition": null,
-                    "competition_short_name": null
+                    "competition_id": 356,
+                    "competition_short_name_zh": "哈萨超"
                 },
                 {
                     "id": 1,
@@ -352,11 +353,11 @@
                     "respon_number": 0,
                     "hit": 0,
                     "fabolus_number": 0,
-                    "getCompetition": null,
-                    "competition_short_name": null
+                    "competition_id": 356,
+                    "competition_short_name_zh": "哈萨超"
                 }
             ],
             "count": 2
         }
     }
-    }
+}
