@@ -147,7 +147,7 @@
         "format_matches": [
             {
                 "match_id": "3416888",
-                "competition_short_name_zh": null,
+                "competition_short_name_zh": 捷丙C,
                 "home_team_name_zh": "多马日利采",
                 "away_team_name_zh": "皮耳森B队",
                 "match_time": "1970-01-01 08:00:00"
