@@ -1,4 +1,5 @@
-1 用户删除评论（{{url}}/api/community/getContent）
+# 社区
+1 社区首页（{{url}}/api/community/getContent）
 
 请求方式： GET
 是否登陆： true
@@ -122,5 +123,36 @@
             }
         ],
         "count": 5
+    }
+}
+
+2 搜索（{{url}}/api/community/getContentByKeyWord）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明 |
+|--------   |--------  |----------|--------|
+| key_word |N       |  N	  |关键字    |
+
+返回结果 
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "format_posts": [],
+        "format_matches": [
+            {
+                "match_id": "3416888",
+                "competition_short_name_zh": null,
+                "home_team_name_zh": "多马日利采",
+                "away_team_name_zh": "皮耳森B队",
+                "match_time": "1970-01-01 08:00:00"
+            }
+        ],
+        "information": [],
+        "users": []
     }
 }
