@@ -540,7 +540,7 @@
     }
 }
 
-2 操作（{{url}}/api/information/informationOperate）
+5 操作（{{url}}/api/information/informationOperate）
 
 请求方式： GET
 是否登陆： true
@@ -559,5 +559,26 @@
     "code": 0,
     "msg": "ok",
     "data": null
-    
-}
+    }
+
+6 发表资讯评论（{{url}}/api/information/informationOperate）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称            |是否必填   |是否加入验签 |参数说明 |
+|--------           |--------  |----------|--------|
+| information_id    |N         |  N	  |资讯id     |
+| top_comment_id    |N         |  N	  |顶级评论id  |
+| parent_id         |N         |  N	  |要回复的id  |
+| content           |N         |  N	  |评论内容    |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
