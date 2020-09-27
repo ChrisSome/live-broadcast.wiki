@@ -582,3 +582,90 @@
     "msg": "ok",
     "data": null
     }
+
+7 资讯详情（{{url}}/api/information/informationInfo）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称            |是否必填   |是否加入验签 |参数说明 |
+|--------           |--------  |----------|--------|
+| information_id    |N         |  N	  |资讯id     |
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": 
+        "information_info": {
+            "id": 1,
+            "admin_id": 0,
+            "title": "穆里尼奥变成了瓜迪奥拉 却输在没有变回自己",
+            "status": 1,
+            "content": "热刺开场的343\n　　三中卫，戴尔居中，动），钉在那里作为支柱；坦甘加与桑切斯一左一右，穆帅解释“因为他们是我们速度？",
+            "hit": 10,
+            "fabolus_number": 0,
+            "created_at": "2020-09-23 13:37:35",
+            "updated_at": "2020-09-23 13:37:35",
+            "respon_number": 0,
+            "img": "https://n.sinaimg.cn/sports/transform/141/w547h394/20200302/d87b-iqfqmat3185417.jpg",
+            "competition_id": 356,
+            "collect_number": 0,
+            "is_report": 0,
+            "match_id": 3421936
+        },
+        "comments": {
+            "id": 1,
+            "content": "很好",
+            "respon_number": 12,
+            "fabolus_number": 2,
+            "user_info": {
+                "id": 33,
+                "nickname": "OpAOEP",
+                "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon"
+            },
+            "child_data": [
+                {
+                    "id": 2,
+                    "content": "s d f",
+                    "user_info": {
+                        "id": 33,
+                        "nickname": "OpAOEP",
+                        "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon"
+                    },
+                    "t_u_info": {
+                        "id": 33,
+                        "nickname": "OpAOEP",
+                        "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon"
+                    }
+                },
+                {
+                    "id": 3,
+                    "content": "是的发送到发送",
+                    "user_info": {
+                        "id": 32,
+                        "nickname": "BzTkrh",
+                        "photo": "https://www.gravatar.com/avatar/abbf678ca9e65442f58c84ea5dc9e31a?s=120&d=identicon"
+                    },
+                    "t_u_info": {
+                        "id": 33,
+                        "nickname": "OpAOEP",
+                        "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon"
+                    }
+                }
+            ]
+        },
+        "count": 0,
+        "relate_match": {
+            "match_id": 3421936,
+            "competition_id": 478,
+            "competition_name": "厄瓜甲秋",
+            "home_team_name": "瓜亚基尔",
+            "away_team_name": "国家报队",
+            "format_match_time": "2020-10-03 04:00"
+        }
+    }
