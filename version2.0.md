@@ -691,3 +691,56 @@
     "msg": "ok",
     "data": null
     }
+
+8 二级评论（{{url}}/api/information/informationChildComment）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+| information_id |  N   |  N	|资讯id    |
+| top_comment_id |  N   |  N	|一级评论id   |
+| parent_id      |  N   |  N	|回复id    |
+| t_u_id         |  N   |  N	|回复人id    |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "id": 3,
+            "content": "是的发送到发送",
+            "fabolus_number": 0,
+            "user_info": {
+                "id": 32,
+                "nickname": "BzTkrh",
+                "photo": "https://www.gravatar.com/avatar/abbf678ca9e65442f58c84ea5dc9e31a?s=120&d=identicon"
+            },
+            "t_user_info": {
+                "id": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+            }
+        },
+        {
+            "id": 2,
+            "content": "s d f",
+            "fabolus_number": 0,
+            "user_info": {
+                "id": 33,
+                "nickname": "OpAOEP",
+                "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon"
+            },
+            "t_user_info": {
+                "id": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350"
+            }
+        }
+    ]
+    }
