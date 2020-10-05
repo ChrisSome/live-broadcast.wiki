@@ -798,3 +798,98 @@
         }
     ]
     }
+
+2 热门赛事（{{url}}/api/footBall/getHotCompetition）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "competition_id": 356,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/b2db315c601e35550890342833f2b693.png",
+            "short_name_zh": "哈萨超"
+        },
+        {
+            "competition_id": 82,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/f2dbd92de6199ae5dc117da8e8b9a892.png",
+            "short_name_zh": "英超"
+        },
+        {
+            "competition_id": 542,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/74ef1042c6c061f558f409876602732d.png",
+            "short_name_zh": "中超"
+        },
+        {
+            "competition_id": 46,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/b8412e60d779eb9cf46470f647f577d3.png",
+            "short_name_zh": "欧冠杯"
+        },
+        {
+            "competition_id": 491,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/eeaae676a32150e5c6a65edb83e30f12.png",
+            "short_name_zh": "亚冠杯"
+        },
+        {
+            "competition_id": 491,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/eeaae676a32150e5c6a65edb83e30f12.png",
+            "short_name_zh": "亚冠杯"
+        },
+        {
+            "competition_id": 45,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/4e6bd9eef20776ce9bc8d9e5f75faa10.png",
+            "short_name_zh": "欧洲杯"
+        },
+        {
+            "competition_id": 120,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/dde8fd9247f1b892a08a4ef769c36d8e.png",
+            "short_name_zh": "西甲"
+        },
+        {
+            "competition_id": 129,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/0c6a25cd746e802296d9064b4504179d.png",
+            "short_name_zh": "德甲"
+        },
+        {
+            "competition_id": 142,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/6fe1471b3c52fce159dfbf6c6732b8ed.png",
+            "short_name_zh": "法甲"
+        },
+        {
+            "competition_id": 108,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/33c884ec265d678a52a6d39c596daa74.png",
+            "short_name_zh": "意甲"
+        },
+        {
+            "competition_id": 567,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/119610dfee9d6d9992acb1cb2238dc5a.png",
+            "short_name_zh": "日职联"
+        },
+        {
+            "competition_id": 590,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/4011ab715f934c5861951024a586b1af.png",
+            "short_name_zh": "澳超"
+        },
+        {
+            "competition_id": 491,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/eeaae676a32150e5c6a65edb83e30f12.png",
+            "short_name_zh": "亚冠杯"
+        },
+        {
+            "competition_id": 491,
+            "logo": "https://cdn.sportnanoapi.com/football/competition/eeaae676a32150e5c6a65edb83e30f12.png",
+            "short_name_zh": "亚冠杯"
+        }
+    ]
+    }
