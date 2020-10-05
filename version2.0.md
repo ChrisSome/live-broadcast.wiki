@@ -893,3 +893,256 @@
         }
     ]
     }
+
+3 国家分类（{{url}}/api/footBall/CategoryCountry）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "category_id": 1,
+            "category_name_zh": "国际",
+            "country": []
+        },
+        {
+            "category_id": 2,
+            "category_name_zh": "欧洲",
+            "country": [
+                {
+                    "country_id": 1,
+                    "name_zh": "英格兰",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/abe7fa07f4a5fe57b27dfb63c6c445d4.png"
+                },
+                {
+                    "country_id": 43,
+                    "name_zh": "亚美尼亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/f595404e89879ec34891288baa366699.png"
+                },
+                {
+                    "country_id": 44,
+                    "name_zh": "黑山",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/74a94a3bd93504baaa56aad8fcaca574.png"
+                },
+                {
+                    "country_id": 45,
+                    "name_zh": "马耳他",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/99e7b1e30266cdd19c21a05fef4942fe.png"
+                },
+                {
+                    "country_id": 46,
+                    "name_zh": "卢森堡",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/de274048f6f46c1de2c4f521236e6fde.png"
+                },
+                {
+                    "country_id": 47,
+                    "name_zh": "法罗群岛",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/787bd087d0301ef5a8a1de27d419ee5e.png"
+                },
+                {
+                    "country_id": 48,
+                    "name_zh": "格鲁吉亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/f2b6151103eb60802f6e86fa4cf27c8a.png"
+                },
+                {
+                    "country_id": 49,
+                    "name_zh": "阿塞拜疆",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/f102845a5631d533dce03496a982b961.png"
+                },
+                {
+                    "country_id": 50,
+                    "name_zh": "北马其顿",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/b9169163dfef163286252e4e022dd03d.png"
+                },
+                {
+                    "country_id": 51,
+                    "name_zh": "安道尔",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/aebf0bf9cac14406ce07c80f625322ed.png"
+                },
+                {
+                    "country_id": 121,
+                    "name_zh": "圣马力诺",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/dc9ef490d6b9e104f0fee41b8f867aed.png"
+                },
+                {
+                    "country_id": 133,
+                    "name_zh": "科索沃",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/7dae6baab778a12616ef0ed38c44831e.png"
+                },
+                {
+                    "country_id": 177,
+                    "name_zh": "直布罗陀",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/4a97da40259f29cdfda5aa7666136d20.png"
+                },
+                {
+                    "country_id": 220,
+                    "name_zh": "列支敦士登",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/af21fbb7b78e62b0c225aa2b6161d24d.png"
+                }
+            ]
+        },
+        {
+            "category_id": 3,
+            "category_name_zh": "美洲",
+            "country": [
+                {
+                    "country_id": 52,
+                    "name_zh": "阿根廷",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/9d57532591487b78cc400b6e82373d29.png"
+                },
+                {
+                    "country_id": 53,
+                    "name_zh": "巴西",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/eb7c280265f0a3af4776e6de74c3d195.png"
+                },
+                {
+                    "country_id": 54,
+                    "name_zh": "美国",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/c0209e5502baf617931c34360dda75eb.png"
+                },
+                {
+                    "country_id": 55,
+                    "name_zh": "智利",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/b44bac835334a1317c6811fc84a4accb.png"
+                },
+                {
+                    "country_id": 56,
+                    "name_zh": "墨西哥",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/30ae25775a43ff0a134da747fc144f56.png"
+                },
+                {
+                    "country_id": 152,
+                    "name_zh": "安提瓜和巴布达",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/cd7d41da74ff5f95c1f4722f8d3fc122.png"
+                },
+                {
+                    "country_id": 157,
+                    "name_zh": "阿鲁巴",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/e32f50f2283cf448d1e4919c60b89a8f.png"
+                },
+                {
+                    "country_id": 238,
+                    "name_zh": "特克斯和凯科斯群岛",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/68c15c8a110975b15a1c3dc1bf493a1f.png"
+                },
+                {
+                    "country_id": 239,
+                    "name_zh": "安圭拉",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/27feedf9a043d7f9d18d70188649180d.png"
+                },
+                {
+                    "country_id": 240,
+                    "name_zh": "巴哈马",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/deb0f7183be4c063f9d37ce73f158064.png"
+                }
+            ]
+        },
+        {
+            "category_id": 4,
+            "category_name_zh": "亚洲",
+            "country": [
+                {
+                    "country_id": 69,
+                    "name_zh": "中国",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/10e39b80cf9e9e75d73249ecfdb5dc8b.png"
+                },
+                {
+                    "country_id": 70,
+                    "name_zh": "日本",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/540a705806803adfb774f0662ed7e2e2.png"
+                },
+                {
+                    "country_id": 71,
+                    "name_zh": "韩国",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/64260cf3c4cc111860fbc0507c5b68f0.png"
+                },                {
+                    "country_id": 210,
+                    "name_zh": "瓦努阿图",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/ad87e29ac7cb4ad518d10eb842d69daa.png"
+                },
+                {
+                    "country_id": 212,
+                    "name_zh": "巴布亚新几内亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/07ab895c2093fbdcee30cc7eb7169778.png"
+                },
+                {
+                    "country_id": 223,
+                    "name_zh": "库克",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/e8ff02e7df08e41e0d4d27481a5ba7a4.png"
+                },
+                {
+                    "country_id": 224,
+                    "name_zh": "美属萨摩亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/b767f71551bb1f465965f52e6f72e503.png"
+                },
+                {
+                    "country_id": 229,
+                    "name_zh": "萨摩亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/7c0deb2284d6f6c3fa0cf6a6817d2605.png"
+                },
+                {
+                    "country_id": 233,
+                    "name_zh": "汤加",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/91dc9b42b8872fd71d58ad6f04893e76.png"
+                }
+            ]
+        },
+        {
+            "category_id": 6,
+            "category_name_zh": "非洲",
+            "country": [
+                {
+                    "country_id": 92,
+                    "name_zh": "南非",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/6e560b5e81ca2d02c5c2fed1e91dc855.png"
+                },
+                {
+                    "country_id": 93,
+                    "name_zh": "尼日利亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/cb1a88d9f9f42926c3dbb8ff2fa465f6.png"
+                },
+                {
+                    "country_id": 94,
+                    "name_zh": "摩洛哥",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/b5f2c199911a9db263be9ba1d0a776a7.png"
+                },
+                {
+                    "country_id": 95,
+                    "name_zh": "突尼斯",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/dc04c085ac94da7cf83efd7ecbbb131b.png"
+                },
+                {
+                    "country_id": 96,
+                    "name_zh": "阿尔及利亚",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/757e67d49de41ba76b3555a10b9924ef.png"
+                },
+                {
+                    "country_id": 97,
+                    "name_zh": "埃及",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/6ac7cd4ff3c0fcbfd2b494706284a02f.png"
+                },
+                {
+                    "country_id": 235,
+                    "name_zh": "索马里",
+                    "logo": "https://cdn.sportnanoapi.com/football/country/5b5a7d76e73b4c3557f98d8a3ba3ab3b.png"
+                }
+            ]
+        },
+        {
+            "category_id": 7,
+            "category_name_zh": "沙滩",
+            "country": []
+        }
+    ]
+    }
