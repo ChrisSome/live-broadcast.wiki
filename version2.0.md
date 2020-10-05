@@ -744,3 +744,57 @@
         }
     ]
     }
+
+
+# 数据中心
+
+1 FIFA排名（{{url}}/api/footBall/FIFAMaleRank）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+| region_id |  N   |  N	|区域id，1-欧洲足联、2-南美洲足联、3-中北美洲及加勒比海足协、4-非洲足联、5-亚洲足联、6-大洋洲足联    |
+| is_male |  N   |  N	|0:女子 1:男子   |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "team": {
+                "id": 10316,
+                "name_zh": "比利时",
+                "name_zht": "比利時",
+                "name_en": "Belgium",
+                "country_logo": "https://cdn.sportnanoapi.com/football/team/f40723ed94042ea9ea36bfb5ad4157b2.png",
+                "logo": "https://cdn.sportnanoapi.com/football/team/632c33ade10c9de84bd856bc9e46c6ac.png"
+            },
+            "region_id": 1,
+            "ranking": 1,
+            "points": 1773,
+            "previous_points": 1765,
+            "position_changed": 0
+        },
+        {
+            "team": {
+                "id": 10234,
+                "name_zh": "法国",
+                "name_zht": "法國",
+                "name_en": "France",
+                "country_logo": "https://cdn.sportnanoapi.com/football/team/8eb4b4c01bf3375828c5494c2f6e7685.png",
+                "logo": "https://cdn.sportnanoapi.com/football/team/c25d791bcb75569e9e2538e6c88dcad4.png"
+            },
+            "region_id": 1,
+            "ranking": 2,
+            "points": 1744,
+            "previous_points": 1733,
+            "position_changed": 0
+        }
+    ]
+    }
