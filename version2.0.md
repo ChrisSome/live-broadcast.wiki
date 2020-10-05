@@ -1146,3 +1146,309 @@
         }
     ]
     }
+
+4 获取国家赛事（{{url}}/api/footBall/competitionByCid）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+| country_id |--------  |----------|国家id|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+            {
+                "competition_id": 82,
+                "short_name_zh": "英超",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/f2dbd92de6199ae5dc117da8e8b9a892.png"
+            },
+            {
+                "competition_id": 83,
+                "short_name_zh": "英冠",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/349caefc8ea220e4e840776502a67d90.png"
+            },
+            {
+                "competition_id": 84,
+                "short_name_zh": "英甲",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png"
+            },
+            {
+                "competition_id": 85,
+                "short_name_zh": "英乙",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/67a530b2c82340aa15d70578e506deb2.png"
+            },
+            {
+                "competition_id": 86,
+                "short_name_zh": "英议联",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/2127bc70f795b4c63e961bd222d34a68.png"
+            },
+            {
+                "competition_id": 87,
+                "short_name_zh": "英议南",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/7e3e7d2c62732af4e66748d2b38cfb41.png"
+            },
+            {
+                "competition_id": 88,
+                "short_name_zh": "英议北",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/30e96c51dde16caf81ee7a618fa263b2.png"
+            },
+            {
+                "competition_id": 89,
+                "short_name_zh": "英南超",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/4ba807160c5db596c605e059a8bca5b2.png"
+            },
+            {
+                "competition_id": 90,
+                "short_name_zh": "英北超",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/a35b25ad8363009ac2b8af3dc18e96a8.png"
+            },
+            {
+                "competition_id": 91,
+                "short_name_zh": "英依超",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/0692f7bb514ccb0bd0992246847c787d.png"
+            },
+            {
+                "competition_id": 92,
+                "short_name_zh": "英女超",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/ec179924df6700eaed539cbff44936ab.png"
+            },
+            {
+                "competition_id": 93,
+                "short_name_zh": "英女南",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/79f654761c4326cd0d1ba45f20ad4d80.png"
+            },
+            {
+                "competition_id": 94,
+                "short_name_zh": "英女北",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/e8308e55e4dfa61a7c52eade0e9c83c0.png"
+            },
+            {
+                "competition_id": 95,
+                "short_name_zh": "英女冠",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/3dd892a355348a60ad19464c52232207.png"
+            },
+            {
+                "competition_id": 96,
+                "short_name_zh": "英U21",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/c616f80b214bcf23743a7d604184e010.png"
+            },
+            {
+                "competition_id": 97,
+                "short_name_zh": "英乙U21",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/9b12aff7744422e0e85d7efd1182ba9c.png"
+            },
+            {
+                "competition_id": 98,
+                "short_name_zh": "英足总杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/4e0f9af9ecbdd7de756b878c30543b9d.png"
+            },
+            {
+                "competition_id": 99,
+                "short_name_zh": "英联杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/c8031a66205fd6de7caaf5fd5032cbab.png"
+            },
+            {
+                "competition_id": 100,
+                "short_name_zh": "英锦赛",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/5eb17b502f66733b3561a2ae344540c6.png"
+            },
+            {
+                "competition_id": 101,
+                "short_name_zh": "英挑杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/3fc20ca64df62c3f3ac177abd84328dc.png"
+            },
+            {
+                "competition_id": 102,
+                "short_name_zh": "英青杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/6ac4f6d1b0155666138fb80313bb3551.png"
+            },
+            {
+                "competition_id": 103,
+                "short_name_zh": "英社盾",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/effc8d37f6bf3679381766be912486ac.png"
+            },
+            {
+                "competition_id": 104,
+                "short_name_zh": "英斯盾",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/f1366a0bd07ad16f43f030f92f4e384c.png"
+            },
+            {
+                "competition_id": 105,
+                "short_name_zh": "英女足总",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/bce9d0b4824cf4845904a6b9ca3064a7.png"
+            },
+            {
+                "competition_id": 106,
+                "short_name_zh": "英女联杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/00a9b6752ec2edbc557cfbe831f76748.png"
+            },
+            {
+                "competition_id": 107,
+                "short_name_zh": "英女杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/7e7e69ea3384874304911625ac34321c.jpg"
+            },
+            {
+                "competition_id": 1110,
+                "short_name_zh": "英U23",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/f26f07e04057682051b61580da8b82eb.png"
+            },
+            {
+                "competition_id": 1126,
+                "short_name_zh": "英乙U23",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/859a1129dbb8e60d3a6711d1aa54e457.png"
+            },
+            {
+                "competition_id": 1148,
+                "short_name_zh": "英U23杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/e0b3816ec3328511c798e07a58f57387.png"
+            },
+            {
+                "competition_id": 1255,
+                "short_name_zh": "慈善盾",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/28fd1705c6b01795a383c483677061c4.png"
+            },
+            {
+                "competition_id": 1273,
+                "short_name_zh": "英后南",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/1fb6cd3325cd93da22be8e4a148a377a.png"
+            },
+            {
+                "competition_id": 1291,
+                "short_name_zh": "英后北",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/388a0d5cb12a2a33a3b7be735f0e01e9.png"
+            },
+            {
+                "competition_id": 1326,
+                "short_name_zh": "英胜利盾",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/d9d0b24893a80863e08a80d5fd5a6ff7.png"
+            },
+            {
+                "competition_id": 1440,
+                "short_name_zh": "TOTE杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/a8d0a13cf02dbeff5a77904b45377355.png"
+            },
+            {
+                "competition_id": 1471,
+                "short_name_zh": "TOTE联",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/464224945ebc72ff641083a1f12cbebd.png"
+            },
+            {
+                "competition_id": 1498,
+                "short_name_zh": "TOTE甲东",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/ab281ce9c4c92b5c898fde2399dad8f8.png"
+            },
+            {
+                "competition_id": 1499,
+                "short_name_zh": "TOTE甲西",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/49fdf705d9d5ec79e1ef7f50552c7ccd.png"
+            },
+            {
+                "competition_id": 1518,
+                "short_name_zh": "TOTE甲中",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/8ad91fe2fcbee907f9b6321e201305e7.png"
+            },
+            {
+                "competition_id": 1537,
+                "short_name_zh": "英后附",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/ae491abc9dccc7111868a27c7e01a5cf.png"
+            },
+            {
+                "competition_id": 1586,
+                "short_name_zh": "英南甲",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/91291eb0f175fd4f57438eb0b7fba0d9.png"
+            },
+            {
+                "competition_id": 1692,
+                "short_name_zh": "英后杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/ca5c286df0472e178029f5e3c0fa917b.png"
+            },
+            {
+                "competition_id": 1715,
+                "short_name_zh": "英依联甲",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/8bfc24178a1da80f42ecc5fcc554098f.png"
+            },
+            {
+                "competition_id": 1763,
+                "short_name_zh": "英后备",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/230f4304258ecb7d1898b26f78a77614.png"
+            },
+            {
+                "competition_id": 1779,
+                "short_name_zh": "英北挑杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/e8c69ef923ed1260caef2481c91cf878.png"
+            },
+            {
+                "competition_id": 1792,
+                "short_name_zh": "英南杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/606dd2bb69c5f279437336f09a1f49a0.png"
+            },
+            {
+                "competition_id": 1810,
+                "short_name_zh": "英南联杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/667c975384374dc0eb2f7a70817c7f8e.png"
+            },
+            {
+                "competition_id": 1824,
+                "short_name_zh": "英北甲",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/d2b7bf0d9a2ebd7423a3053f017568dc.png"
+            },
+            {
+                "competition_id": 1844,
+                "short_name_zh": "英郡杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/eed0835e6ffd017e5248368e2aa77b9c.png"
+            },
+            {
+                "competition_id": 1910,
+                "short_name_zh": "EFL杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/6520236b0df83bd30d9bc6095ca372d4.png"
+            },
+            {
+                "competition_id": 1911,
+                "short_name_zh": "英南甲东",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/d5f160cf7c7989f41d98f4628a5605c7.png"
+            },
+            {
+                "competition_id": 2099,
+                "short_name_zh": "英依杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/1aac3c0886ca16d9621d4fbdeac809f9.png"
+            },
+            {
+                "competition_id": 2161,
+                "short_name_zh": "英U18",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/0f0825a117eaaf04744624c74b84b2ed.png"
+            },
+            {
+                "competition_id": 2182,
+                "short_name_zh": "英南甲西",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/5fd24f1f66c9b45032b82778367dc91b.png"
+            },
+            {
+                "competition_id": 2183,
+                "short_name_zh": "英郡联",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/d5c9038c671f5eb79963e3512ee3905e.png"
+            },
+            {
+                "competition_id": 2737,
+                "short_name_zh": "英U21杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/f1e6906909f5cdcb353a961e5c9064d7.png"
+            },
+            {
+                "competition_id": 2914,
+                "short_name_zh": "英南超中",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/f6ba2d1671ef84a7d1a2cc11291c7017.png"
+            },
+            {
+                "competition_id": 2930,
+                "short_name_zh": "曼市杯",
+                "logo": "https://cdn.sportnanoapi.com/football/competition/bdd491f627a0896fb75290cbfb8c6b8f.png"
+            }
+        ]
+    }
