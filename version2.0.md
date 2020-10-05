@@ -542,7 +542,7 @@
 
 5 操作（{{url}}/api/information/informationOperate）
 
-请求方式： GET
+请求方式： POST
 是否登陆： true
 
 请求参数：
@@ -561,9 +561,9 @@
     "data": null
     }
 
-6 发表资讯评论（{{url}}/api/information/informationOperate）
+6 发表资讯评论（{{url}}/api/information/informationComment）
 
-请求方式： GET
+请求方式： POST
 是否登陆： true
 
 请求参数：
