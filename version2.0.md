@@ -143,8 +143,28 @@
                 "home_win": 3
             }
         ],
-        "information": [],
-        "users": []
+        "information": [
+            {
+                "id": 1,
+                "title": "穆里尼奥变成了瓜迪奥拉 却输在没有变回自己",
+                "img": "https://n.sinaimg.cn/sports/transform/141/w547h394/20200302/d87b-iqfqmat3185417.jpg",
+                "is_fabolus": false,
+                "fabolus_number": 0,
+                "respon_number": 0,
+                "competition_id": 356,
+                "created_at": "2020-09-23 13:37:35",
+                "competition_name": "哈萨克斯坦超级联赛"
+            }
+        ],
+        "users": [
+            {
+                "id": 1,
+                "nickname": "申请昵称",
+                "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
+                "fans_count": 5,
+                "is_follow": false
+            }
+        ]
     }
 }
 
