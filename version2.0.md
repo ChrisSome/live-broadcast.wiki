@@ -38,16 +38,16 @@
             {
                 "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
                 "url": "www.baidu.com",
-                "type": 1,
-                "post_id": 1,
-                "post_title": "999999"
+                "type": 1, //1:帖子 根据下方id直接跳转 2:广告 跳上方url 3资讯 根据下方id直接跳转
+                "id": 1,
+                "title": "999999"
             },
             {
                 "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
                 "url": "www.baidu.com",
                 "type": 1,
-                "post_id": 1,
-                "post_title": "999999"
+                "id": 1,
+                "title": "999999"
             }
         ],
         "top_posts": [
