@@ -20,30 +20,15 @@
         "title": [
             {
                 "id": 1,
-                "name": "全部",
-                "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/7b509adbc150f572.png",
-                "status": 1,
-                "created_at": "2020-09-24 13:29:25",
-                "content_imgs": "[{\"img\":\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/c03c737c7502cb12.png\",\"url\":\"www.baidu.com\"},{\"img\":\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/c03c737c7502cb12.png\",\"url\":\"www.baidu.com\"}]",
-                "annoucement_id": null
+                "name": "全部"
             },
             {
                 "id": 2,
-                "name": "天下杂谈",
-                "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/7b509adbc150f572.png",
-                "status": 1,
-                "created_at": "2020-07-21 16:19:50",
-                "content_imgs": "[{\"img\":\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/c03c737c7502cb12.png\",\"url\":\"www.baidu.com\"},{\"img\":\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/c03c737c7502cb12.png\",\"url\":\"www.baidu.com\"}]",
-                "annoucement_id": null
+                "name": "天下杂谈"
             },
             {
                 "id": 3,
-                "name": "足球天地",
-                "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/a44ba45c104c60dc.png",
-                "status": 1,
-                "created_at": "2020-07-04 17:22:54",
-                "content_imgs": "[{\"img\":\"http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/91969aef4a891373.png\",\"url\":\"www.baidu.com\"}]",
-                "annoucement_id": "[1,2]"
+                "name": "足球天地"
             }
         ],
         "banner": [
