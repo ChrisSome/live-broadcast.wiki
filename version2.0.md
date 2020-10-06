@@ -37,11 +37,17 @@
         "banner": [
             {
                 "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
-                "url": "www.baidu.com"
+                "url": "www.baidu.com",
+                "type": 1,
+                "post_id": 1,
+                "post_title": "999999"
             },
             {
                 "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/c03c737c7502cb12.png",
-                "url": "www.baidu.com"
+                "url": "www.baidu.com",
+                "type": 1,
+                "post_id": 1,
+                "post_title": "999999"
             }
         ],
         "top_posts": [
