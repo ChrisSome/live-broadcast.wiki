@@ -205,6 +205,30 @@
     }
 }
 
+4 搜索（{{url}}/api/community/postAdd）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明|
+|--------   |-------- |----------|--------|
+| content   |   Y     |    N	  |内容    |
+| title     |   Y     |    N	  |标题    |
+| cat_id    |   Y     |    N	  |分类    |
+| is_save   |   Y     |    N	  |是否保存 |
+| imgs      |   Y     |    N	  |图片    |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+}
+
+
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
