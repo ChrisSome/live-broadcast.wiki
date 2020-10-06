@@ -10,9 +10,9 @@
 |--------   |--------  |----------|--------|
 | category_id |N       |  N	  |分类id    |
 | order_type  |Y       |   Y      |1:热度 2最新发帖 3最早发帖 4最新回复  |
-| page       |Y        |   Y      |  |
-| size       |Y        |   Y      | |
-| is_refine       |Y        |   Y      | |
+| page       |Y        |   Y      |        |
+| size       |Y        |   Y      |        |
+| is_refine  |Y        |   Y      | 加精    |
 
 返回结果 
 
