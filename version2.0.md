@@ -158,6 +158,53 @@
     }
 }
 
+3 关注（{{url}}/api/community/myFollowUserPosts）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明 |
+|--------   |--------  |----------|--------|
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 113,
+                "user_id": 30,
+                "title": "Yrryhg",
+                "content": "Ffghh\n\n\n\nGyuiiii",
+                "img": null,
+                "imgs": [],
+                "created_at": "2020-09-15 19:16:38",
+                "hit": 0,
+                "fabolus_number": 0,
+                "respon_number": 0,
+                "collect_number": 0,
+                "userInfo": {
+                    "id": 30,
+                    "nickname": "mark",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg"
+                },
+                "is_follow": true,
+                "is_collect": false,
+                "lasted_resp": "2020-09-15 19:16:38",
+                "is_fabolus": false,
+                "is_me": false,
+                "cat_name": "全部",
+                "cat_id": 1
+            }
+        ],
+        "count": 1
+    }
+}
+
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
