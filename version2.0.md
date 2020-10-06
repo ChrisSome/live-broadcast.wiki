@@ -72,57 +72,33 @@
         ],
         "normal_posts": [
             {
-                "id": 68,
-                "title": "我94196",
+                "id": 72,
+                "user_id": 4,
+                "title": "科恩最",
+                "content": "科普文",
+                "img": null,
                 "imgs": null,
-                "content": "我是测试数据",
+                "created_at": "2020-08-09 20:12:09",
+                "hit": 0,
                 "fabolus_number": 0,
-                "collect_number": 0,
                 "respon_number": 0,
-                "created_at": "2020-08-09 20:05:14"
-            },
-            {
-                "id": 69,
-                "title": "我是嗯",
-                "imgs": null,
-                "content": "919191199",
-                "fabolus_number": 0,
                 "collect_number": 0,
-                "respon_number": 0,
-                "created_at": "2020-08-09 20:06:06"
-            },
-            {
-                "id": 77,
-                "title": "我会一直2",
-                "imgs": "null",
-                "content": "你体重额回一下锤子",
-                "fabolus_number": 0,
-                "collect_number": 0,
-                "respon_number": 0,
-                "created_at": "2020-08-10 20:36:50"
-            },
-            {
-                "id": 83,
-                "title": "5181919doggy",
-                "imgs": "[\"http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/a72a85c32e1f20e1.jpg\"]",
-                "content": "突突突突",
-                "fabolus_number": 0,
-                "collect_number": 0,
-                "respon_number": 0,
-                "created_at": "2020-08-10 22:35:17"
-            },
-            {
-                "id": 85,
-                "title": "我会一直2",
-                "imgs": "[\"http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/1435304d24146c00.jpg\"]",
-                "content": "111212121",
-                "fabolus_number": 0,
-                "collect_number": 0,
-                "respon_number": 0,
-                "created_at": "2020-08-10 22:38:16"
+                "userInfo": {
+                    "id": 4,
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg"
+                },
+                "is_follow": false,
+                "is_collect": false,
+                "lasted_resp": "2020-08-09 20:12:09",
+                "is_fabolus": false,
+                "is_me": false,
+                "cat_name": "天下杂谈",
+                "cat_id": 2
             }
+           
         ],
-        "count": 5
+        "count": 1
     }
 }
 
