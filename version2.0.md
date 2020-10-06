@@ -175,7 +175,7 @@
     }
 }
 
-4 搜索（{{url}}/api/community/postAdd）
+4 关注（{{url}}/api/community/postAdd）
 
 请求方式： GET
 是否登陆： true
@@ -196,6 +196,50 @@
     "code": 0,
     "msg": "ok",
     "data": null
+}
+
+5 热搜榜（{{url}}/api/community/hotSearch）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明|
+|--------   |-------- |----------|--------|
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "content": "变形金刚大战美猴王",
+            "type": 1,  //1:帖子 2资讯 3比赛 根据下方id点击跳转
+            "id": 1
+        },
+        {
+            "content": "哥斯拉智斗猪八戒",
+            "type": 1,
+            "id": 1
+        },
+        {
+            "content": "国足赢得大力神杯",
+            "type": 1,
+            "id": 1
+        },
+        {
+            "content": "张飞怒斩潘金莲",
+            "type": 1,
+            "id": 1
+        },
+        {
+            "content": "霸道总裁之魔教教主",
+            "type": 1,
+            "id": 1
+        }
+    ]
 }
 
 
