@@ -409,6 +409,174 @@
     }
 }
 
+6 热搜榜（{{url}}/api/community/hotSearch）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明|
+|--------   |-------- |----------|--------|
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "fatherComment": {
+            "id": 1,
+            "post_id": 1,
+            "post_title": "999999",
+            "post_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+            "parent_id": 0,
+            "parent_content": "",
+            "content": "所得到的所",
+            "created_at": "2020-09-07 19:37:32",
+            "fabolus_number": 1,
+            "is_fabolus": false,
+            "userInfo": {
+                "id": 4,
+                "mobile": "17343214247",
+                "nickname": "cokMark07",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                "level": 1
+            },
+            "is_follow": false,
+            "respon_number": 4,
+            "top_comment_id": 0,
+            "tuInfo": {
+                "id": 4,
+                "mobile": "17343214247",
+                "nickname": "cokMark07",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                "level": 1
+            }
+        },
+        "childComment": [
+            {
+                "id": 17,
+                "post_id": 102,
+                "post_title": "加加看",
+                "post_content": "魔装学园",
+                "parent_id": 3,
+                "parent_content": "所得到的所",
+                "content": "sdfsdfsdf",
+                "created_at": "2020-10-05 16:21:01",
+                "fabolus_number": 0,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 4,
+                    "mobile": "17343214247",
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                    "level": 1
+                },
+                "is_follow": false,
+                "respon_number": 0,
+                "top_comment_id": 1,
+                "tuInfo": {
+                    "id": 2,
+                    "mobile": "15670660963",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                    "level": 1
+                }
+            },
+            {
+                "id": 5,
+                "post_id": 102,
+                "post_title": "加加看",
+                "post_content": "魔装学园",
+                "parent_id": 1,
+                "parent_content": "所得到的所",
+                "content": "单声道",
+                "created_at": "2020-09-07 19:44:05",
+                "fabolus_number": 1,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 4,
+                    "mobile": "17343214247",
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                    "level": 1
+                },
+                "is_follow": false,
+                "respon_number": 0,
+                "top_comment_id": 1,
+                "tuInfo": {
+                    "id": 4,
+                    "mobile": "17343214247",
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                    "level": 1
+                }
+            },
+            {
+                "id": 3,
+                "post_id": 102,
+                "post_title": "加加看",
+                "post_content": "魔装学园",
+                "parent_id": 1,
+                "parent_content": "所得到的所",
+                "content": "的跨境电商国家大事",
+                "created_at": "2020-09-07 19:43:46",
+                "fabolus_number": 1,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 4,
+                    "mobile": "17343214247",
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                    "level": 1
+                },
+                "is_follow": false,
+                "respon_number": 0,
+                "top_comment_id": 1,
+                "tuInfo": {
+                    "id": 2,
+                    "mobile": "15670660963",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                    "level": 1
+                }
+            },
+            {
+                "id": 2,
+                "post_id": 1,
+                "post_title": "999999",
+                "post_content": "内容223123123123\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t",
+                "parent_id": 1,
+                "parent_content": "所得到的所",
+                "content": "胜多负少大",
+                "created_at": "2020-09-07 19:37:37",
+                "fabolus_number": 1,
+                "is_fabolus": false,
+                "userInfo": {
+                    "id": 4,
+                    "mobile": "17343214247",
+                    "nickname": "cokMark07",
+                    "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                    "level": 1
+                },
+                "is_follow": false,
+                "respon_number": 0,
+                "top_comment_id": 1,
+                "tuInfo": {
+                    "id": 2,
+                    "mobile": "15670660963",
+                    "nickname": "etVII8",
+                    "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                    "level": 1
+                }
+            }
+        ],
+        "count": 4
+    }
+}
+
+
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
