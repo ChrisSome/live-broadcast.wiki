@@ -971,7 +971,7 @@
 | type    |N         |  N	|1，2，3点赞/收藏/举报，4，5，6对应取消    |
 | report_type |N     |  N	|1:帖子，2：帖子评论，3：资讯，4：资讯评论 5 用户 6直播间发言   |
 | item_id |N         |  N	|要操作的id    |
-| author_id |N         |  N	|作者id    |
+| author_id |N         |  N	|作者id #单独举报用户 author_id=0   |
 
 返回结果 
 
