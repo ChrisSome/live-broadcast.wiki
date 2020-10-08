@@ -298,6 +298,7 @@
 | page   |   Y     |    N	  |    |
 | size   |   Y     |    N	  |帖子id    |
 | order_type   |   Y     |    N	  |1:热度（回复数 默认）2:最早发帖 3:最新发帖 4:最新回复    |
+| only_author  |   Y     |    N	  |0/1    |
 
 
 返回结果 
