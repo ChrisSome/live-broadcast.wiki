@@ -583,6 +583,26 @@
 }
 
 
+8 用户发表评论（{{url}}/api/community/doComment）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称    |是否必填   |是否加入验签 |参数说明|
+|--------   |-------- |----------|--------|
+|comment_id |    Y    |    Y     |回复或评论id|
+|post_id       |    Y    |    N     |        |
+|content       |    Y    |    N     |        |
+|top_comment_id |    Y   |    N     |        |
+
+返回结果
+{
+    "code": 0,
+    "msg": "ok",
+    "data":null
+}
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
