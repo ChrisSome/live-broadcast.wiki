@@ -412,7 +412,7 @@
     }
 }
 
-6 热搜榜（{{url}}/api/community/hotSearch）
+7 帖子回复列表（{{url}}/api/community/getAllChildComments）
 
 请求方式： GET
 是否登陆： true
@@ -421,7 +421,10 @@
 
 |参数名称    |是否必填   |是否加入验签 |参数说明|
 |--------   |-------- |----------|--------|
-
+|comment_id |-------- |----------|回复或评论id|
+|page       |    Y    |    N     |        |
+|size       |    Y    |    N     |        |
+ 
 返回结果 
 
     {
