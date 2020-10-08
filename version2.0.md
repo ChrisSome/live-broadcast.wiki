@@ -597,12 +597,12 @@
 |content       |    Y    |    N     |        |
 |top_comment_id |    Y   |    N     |        |
 
-返回结果
-{
+ 返回结果
+ {
     "code": 0,
     "msg": "ok",
     "data":null
-}
+ }
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
