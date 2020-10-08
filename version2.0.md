@@ -601,8 +601,8 @@
  {
     "code": 0,
     "msg": "ok",
-    "data":null
- }
+    "data": null
+}
 # 资讯
 1 主题栏（{{url}}/api/information/titleBar）
 
