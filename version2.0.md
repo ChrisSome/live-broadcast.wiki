@@ -592,7 +592,7 @@
 
 |参数名称    |是否必填   |是否加入验签 |参数说明|
 |--------   |-------- |----------|--------|
-|comment_id |    Y    |    Y     |回复或评论id|
+|parent_id |    Y    |    Y     |回复或评论id|
 |post_id       |    Y    |    N     |        |
 |content       |    Y    |    N     |        |
 |top_comment_id |    Y   |    N     |        |
