@@ -1951,7 +1951,7 @@
 |--------  |-------- |----------|--------|
 | type    |    Y    |  N	|类型 1比赛设置 2推送设置 3隐私设置   |
 | notice     |    Y    |  N	|比赛设置 start,goal,over,only_my_interest    |
-| push     |    Y    |  N	|推送设置 start,goal,over   |
+| push     |    Y    |  N	|推送设置 start,goal,over,information(1所有 2头条 3不推送)   |
 | private     |    Y    |  N	|隐私设置 see_my_post((1所有 2我关注的 3我的粉丝 4仅自己)) see_my_post_comment(1所有 2我关注的 3我的粉丝 4仅自己) see_my_information_comment(1所有 2我关注的 3我的粉丝 4仅自己)    |
 
 返回结果 
