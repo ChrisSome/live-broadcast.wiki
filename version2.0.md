@@ -1937,3 +1937,32 @@
     "msg": "ok",
     "data": null
     }
+
+
+# 个人中心
+1 用户设置（{{url}}/api/user/userSetting）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+| type    |    Y    |  N	|类型 1比赛设置 2推送设置 3隐私设置   |
+| notice     |    Y    |  N	|比赛设置 start,goal,over,only_my_interest    |
+| push     |    Y    |  N	|推送设置 start,goal,over   |
+| private     |    Y    |  N	|隐私设置 see_my_post see_my_post_comment see_my_information_comment    |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "start": 1,
+        "goal": 1,
+        "over": 1,
+        "only_my_interest": 1
+    }
+    }
