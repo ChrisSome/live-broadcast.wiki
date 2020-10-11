@@ -321,20 +321,21 @@
                 "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/37e1e9e01586030a.jpg"
             ],
             "created_at": "2020-06-16 13:11:19",
-            "hit": 12,
-            "fabolus_number": 102,
+            "hit": null,
+            "fabolus_number": 103,
             "respon_number": 37,
             "collect_number": 2,
-            "userInfo": {
+            "user_info": {
                 "id": 1,
                 "nickname": "申请昵称",
                 "photo": "https://ns-strategy.cdn.bcebos.com/ns-strategy/upload/fc_big_pic/part-00092-3414.jpg",
-                "level": 1
+                "level": 1,
+                "is_offical": 0
             },
             "is_follow": false,
             "is_collect": false,
             "lasted_resp": "2020-09-07 19:37:37",
-            "is_fabolus": false,
+            "is_fabolus": true,
             "is_me": false,
             "cat_name": "全部",
             "cat_id": 1,
@@ -342,15 +343,17 @@
         },
         "comment": [
             {
+                "comment_id": 1,
                 "user_info": {
                     "id": 4,
                     "mobile": "17343214247",
                     "nickname": "cokMark07",
                     "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
-                    "level": 1
+                    "level": 1,
+                    "is_offical": 0
                 },
                 "is_follow": false,
-                "content": "所得到的所",
+                "content": "5omA5b6X5Yiw55qE5omA",
                 "child_comment_list": [
                     {
                         "id": 17,
@@ -358,27 +361,29 @@
                         "post_title": "加加看",
                         "post_content": "魔装学园",
                         "parent_id": 3,
-                        "parent_content": "所得到的所",
-                        "content": "sdfsdfsdf",
+                        "parent_content": "5omA5b6X5Yiw55qE5omA",
+                        "content": "c2Rmc2Rmc2Rm",
                         "created_at": "2020-10-05 16:21:01",
                         "fabolus_number": 0,
                         "is_fabolus": false,
-                        "userInfo": {
+                        "user_info": {
                             "id": 4,
                             "mobile": "17343214247",
                             "nickname": "cokMark07",
                             "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
-                            "level": 1
+                            "level": 1,
+                            "is_offical": 0
                         },
                         "is_follow": false,
                         "respon_number": 0,
                         "top_comment_id": 1,
-                        "tuInfo": {
+                        "t_u_info": {
                             "id": 2,
                             "mobile": "15670660963",
                             "nickname": "etVII8",
                             "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
-                            "level": 1
+                            "level": 1,
+                            "is_offical": 0
                         }
                     },
                     {
@@ -387,33 +392,39 @@
                         "post_title": "加加看",
                         "post_content": "魔装学园",
                         "parent_id": 1,
-                        "parent_content": "所得到的所",
-                        "content": "单声道",
+                        "parent_content": "5omA5b6X5Yiw55qE5omA",
+                        "content": "5Y2V5aOw6YGT",
                         "created_at": "2020-09-07 19:44:05",
                         "fabolus_number": 1,
                         "is_fabolus": false,
-                        "userInfo": {
+                        "user_info": {
                             "id": 4,
                             "mobile": "17343214247",
                             "nickname": "cokMark07",
                             "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
-                            "level": 1
+                            "level": 1,
+                            "is_offical": 0
                         },
                         "is_follow": false,
                         "respon_number": 0,
                         "top_comment_id": 1,
-                        "tuInfo": {
+                        "t_u_info": {
                             "id": 4,
                             "mobile": "17343214247",
                             "nickname": "cokMark07",
                             "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
-                            "level": 1
+                            "level": 1,
+                            "is_offical": 0
                         }
                     }
                 ],
-                "child_comment_count": 4
+                "child_comment_count": 3,
+                "is_fabolus": false,
+                "fabolus_number": 1,
+                "created_at": "2020-09-07 19:37:32"
             }
-        ]
+        ],
+        "count": 1
     }
 }
 
