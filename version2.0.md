@@ -1966,3 +1966,33 @@
         "only_my_interest": 1
     }
     }
+
+2 个人中心首页（{{url}}/api/user/UserCenter）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "user_info": {
+            "id": 33,
+            "nickname": "OpAOEP",
+            "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon",
+            "level": 1,
+            "is_offical": 0
+            },
+        "fans_count": 0,
+        "follow_count": 0,
+        "fabolus_count": 4
+        }
+    }
