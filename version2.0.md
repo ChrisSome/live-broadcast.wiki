@@ -2042,3 +2042,27 @@
     "msg": "ok",
     "data": null
     }
+
+4 修改个人信息（{{url}}/api/user/editUser）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|nickname  |    Y    |          |  昵称   |
+|photo     |    Y    |          |  头像   |
+|old_password     |    Y    |          |  旧密码   |
+|new_password     |    Y    |          |  新密码   |
+
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
