@@ -2056,6 +2056,10 @@
 |photo     |    Y    |          |  头像   |
 |old_password     |    Y    |          |  旧密码   |
 |new_password     |    Y    |          |  新密码   |
+|mobile     |    Y    |          |  手机号   |
+|code     |    Y    |          |  验证码   |
+|type     |    Y    |          |  1:昵称 2头像 3密码 4手机号  |
+
 
 
 
