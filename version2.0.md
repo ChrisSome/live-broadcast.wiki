@@ -2162,3 +2162,27 @@
     "msg": "ok",
     "data": null
     }
+
+6 收藏夹（{{url}}/api/user/editUser）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|nickname  |    Y    |          |   |
+|photo  |    Y    |          |   |
+|old_password  |    Y    |          |   |
+|new_password  |    Y    |          |   |
+|mobile  |    Y    |          |   |
+|type     |    Y    |          |  1 昵称 2头像 3密码 4绑定手机号  |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
