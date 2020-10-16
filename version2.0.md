@@ -2163,7 +2163,7 @@
     "data": null
     }
 
-6 收藏夹（{{url}}/api/user/editUser）
+6 修改个人信息（{{url}}/api/user/editUser）
 
 请求方式： POST
 是否登陆： true
@@ -2185,4 +2185,69 @@
     "code": 0,
     "msg": "ok",
     "data": null
+    }
+
+7 草稿箱（{{url}}/api/user/drafts）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|page  |    Y    |          |   |
+|size  |    Y    |          |   |
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "data": [
+            {
+                "id": 19,
+                "user_id": 2,
+                "title": "帖子标题2",
+                "status": 4,
+                "is_top": 0,
+                "content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
+                "remark": "",
+                "hit": 2,
+                "fabolus_number": 100,
+                "created_at": "2020-07-22 18:10:21",
+                "updated_at": "2020-07-22 18:10:21",
+                "respon_number": 18,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "cat_id": 2,
+                "is_refine": 0,
+                "collect_number": 6,
+                "imgs": null,
+                "last_respon_time": null
+            },
+            {
+                "id": 5,
+                "user_id": 2,
+                "title": "帖子标题7777",
+                "status": 4,
+                "is_top": 1,
+                "content": "帖子内容沙发上看纽芬兰省康纳利咖啡能少了帖子内容沙发上看纽芬兰省康纳利咖啡能少了",
+                "remark": "",
+                "hit": 26,
+                "fabolus_number": 101,
+                "created_at": "2020-07-22 15:12:53",
+                "updated_at": "2020-07-22 15:12:53",
+                "respon_number": 16,
+                "img": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http%3A%2F%2Ft7.baidu.com%2Fit%2Fu%3D3616242789%2C1098670747%26fm%3D79%26app%3D86%26f%3DJPEG%3Fw%3D900%26h%3D1350",
+                "cat_id": 2,
+                "is_refine": 1,
+                "collect_number": 6,
+                "imgs": "[\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/37e1e9e01586030a.jpg\",\"http:\/\/live-broadcast-system.oss-cn-hongkong.aliyuncs.com\/37e1e9e01586030a.jpg\"]",
+                "last_respon_time": null
+            }
+        ],
+        "count": 2
+    }
     }
