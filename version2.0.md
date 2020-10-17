@@ -2336,3 +2336,64 @@
     "msg": "ok",
     "data": null
     }
+
+11 关注及粉丝列表（{{url}}/api/user/myFollowings）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|uid  |    Y    |          | 用户id  |
+|type     |    Y    |          |  1 关注列表 2粉丝列表  |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": 
+        {
+        "data": [
+            {
+                "is_follow": true,
+                "is_me": false,
+                "id": 2,
+                "nickname": "etVII8",
+                "photo": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1595328071987&di=4485e169139960c60842d6556c7e0eb1&imgtype=0&src=http://t7.baidu.com/it/u=3616242789,1098670747&fm=79&app=86&f=JPEG?w=900&h=1350",
+                "level": null,
+                "is_offical": null
+            },
+            {
+                "is_follow": true,
+                "is_me": false,
+                "id": 3,
+                "nickname": "昵称",
+                "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                "level": null,
+                "is_offical": null
+            },
+            {
+                "is_follow": true,
+                "is_me": false,
+                "id": 4,
+                "nickname": "cokMark07",
+                "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/b57075a366d9c6b7.jpg",
+                "level": null,
+                "is_offical": null
+            },
+            {
+                "is_follow": true,
+                "is_me": false,
+                "id": 33,
+                "nickname": "OpAOEP",
+                "photo": "https://www.gravatar.com/avatar/bfffbe5993454b1c23b6b7cc09d9d580?s=120&d=identicon",
+                "level": null,
+                "is_offical": null
+            }
+        ],
+        "count": 4
+    }
+    }
