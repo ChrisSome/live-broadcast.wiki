@@ -2414,7 +2414,51 @@
     {
     "code": 0,
     "msg": "ok",
-    "data": getAvailableTask
+    "data": {
+        "user_info": {
+            "id": 30,
+            "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
+            "level": 1,
+            "is_offical": 0,
+            "point": 120
+        },
+        "task_list": {
+            "1": {
+                "id": 1,
+                "name": "每日签到",
+                "status": 1,
+                "times_per_day": 1,
+                "points_per_time": 100,
+                "done_times": 0
+            },
+            "2": {
+                "id": 2,
+                "name": "社区发帖",
+                "status": 1,
+                "times_per_day": 5,
+                "points_per_time": 5,
+                "done_times": 0
+            },
+            "3": {
+                "id": 3,
+                "name": "评论回帖",
+                "status": 1,
+                "times_per_day": 5,
+                "points_per_time": 5,
+                "done_times": 0
+            },
+            "4": {
+                "id": 4,
+                "name": "分享好友",
+                "status": 1,
+                "times_per_day": 5,
+                "points_per_time": 10,
+                "done_times": 0
+            }
+        },
+        "d_value": 380,
+        "t_value": 500
+    }
     }
 
 13 签到与分享任务（{{url}}/api/user/userDoTask）
