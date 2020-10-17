@@ -2417,7 +2417,7 @@
     "data": getAvailableTask
     }
 
-13 签到（{{url}}/api/user/userSign）
+13 签到（{{url}}/api/user/userDoTask）
 
 请求方式： POST
 是否登陆： true
@@ -2426,6 +2426,7 @@
 
 |参数名称   |是否必填   |是否加入验签|参数说明 |
 |--------  |-------- |----------|--------|
+|task_id  |-------- |----------|任务id|
 
 
 返回结果 
