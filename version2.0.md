@@ -2414,40 +2414,7 @@
     {
     "code": 0,
     "msg": "ok",
-    "data": {
-        "1": {
-            "id": 1,
-            "name": "每日签到",
-            "status": 1,
-            "times_per_day": 1,  //每日可做次数
-            "points_per_time": 100, //每次加100分
-            "done_times": 0  //今日已做次数
-        },
-        "2": {
-            "id": 2,
-            "name": "社区发帖",
-            "status": 1,
-            "times_per_day": 5,
-            "points_per_time": 5,
-            "done_times": 0
-        },
-        "3": {
-            "id": 3,
-            "name": "评论回帖",
-            "status": 1,
-            "times_per_day": 5,  
-            "points_per_time": 5,
-            "done_times": 0
-        },
-        "4": {
-            "id": 4,
-            "name": "分享好友",
-            "status": 1,
-            "times_per_day": 5,
-            "points_per_time": 10,
-            "done_times": 0
-        }
-    }
+    "data": getAvailableTask
     }
 
 13 签到（{{url}}/api/user/userSign）
