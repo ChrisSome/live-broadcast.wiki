@@ -2417,7 +2417,7 @@
     "data": getAvailableTask
     }
 
-13 签到（{{url}}/api/user/userDoTask）
+13 签到与分享任务（{{url}}/api/user/userDoTask）
 
 请求方式： POST
 是否登陆： true
