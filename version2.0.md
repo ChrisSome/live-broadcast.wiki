@@ -2019,7 +2019,30 @@
 
 
 # 用户
-1 用户关注（{{url}}/api/user/userFollow）
+1 用户关注（{{url}}/api/user/doLogin）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| type   |  N   |  N	|1手机号短信登录 2手机号密码登录 |
+| mobile |  N   |  N	|手机号   |
+| code |  N   |  N	|短信验证码   |
+| password |  N   |  N	|密码  |
+| cid |  N   |  N	|手机凭证  |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
+
+2 用户关注（{{url}}/api/user/userFollow）
 
 请求方式： POST
 是否登陆： true
@@ -2039,6 +2062,44 @@
     "data": null
     }
 
+3 用户推出登录（{{url}}/api/user/doLogout）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| fd   |  N   |  N	|socket连接id |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
+
+4 发送短信（{{url}}/api/user/userSendSmg）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| type   |  N   |  N	|1注册 2其他 （因为注册时手机号时新号，其他情况会对比传入的mobile与原mobile） |
+| mobile   |  N   |  N	|手机号 |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
 
 # 个人中心
 1 用户设置（{{url}}/api/user/userSetting）
