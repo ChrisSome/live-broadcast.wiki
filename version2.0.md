@@ -2101,6 +2101,29 @@
     "data": null
     }
 
+5 注册（{{url}}/api/user/logon）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| nickname   |  N   |  N	|昵称|
+| mobile   |  N   |  N	|手机号 |
+| password   |  N   |  N	|密码 |
+| mobile_code   |  N   |  N	|手机验证码 |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
+
+
 # 个人中心
 1 用户设置（{{url}}/api/user/userSetting）
 
