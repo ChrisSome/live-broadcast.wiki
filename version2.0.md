@@ -2568,8 +2568,39 @@
                 }
             ],
             "count": 2
-        },
-        "total": {
+        }
+    }
+    }
+
+15 用户基本信息（{{url}}/api/community/userInfo）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|user_id  |-------- |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 30,
+        "nickname": "mark",
+        "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
+        "level": 1,
+        "point": 425,
+        "is_offical": 0,
+        "fans_count": 0,
+        "follow_count": 4,
+        "is_me": true,
+        "is_follow": false,
+        "item_total": {
             "post_total": 2,
             "comment_total": 39,
             "information_comment_total": 1
