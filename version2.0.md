@@ -2502,74 +2502,10 @@
     "code": 0,
     "msg": "ok",
     "data": {
-        "user_info": {
-            "id": 30,
-            "nickname": "mark",
-            "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
-            "level": 1,
-            "is_offical": 0
-        },
         "is_me": true,
-        "data": {
+        "is_follow": false,
+        "list": {
             "data": [
-                {
-                    "id": 118,
-                    "user_id": 30,
-                    "title": "嗯嗯最终",
-                    "content": "发抽烟",
-                    "img": null,
-                    "imgs": [
-                        "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/a30b22cf69805a97.jpg"
-                    ],
-                    "created_at": "2020-10-09 14:00:34",
-                    "hit": 1,
-                    "fabolus_number": 1,
-                    "respon_number": 9,
-                    "collect_number": 0,
-                    "user_info": {
-                        "id": 30,
-                        "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
-                        "nickname": "mark",
-                        "level": 1,
-                        "is_offical": 0
-                    },
-                    "is_follow": false,
-                    "is_collect": false,
-                    "lasted_resp": "2020-10-09 19:40:49",
-                    "is_fabolus": false,
-                    "is_me": false,
-                    "cat_name": "足球天地",
-                    "cat_id": 3,
-                    "is_refine": 0
-                },
-                {
-                    "id": 117,
-                    "user_id": 30,
-                    "title": "鼻孔",
-                    "content": "嗯摸摸哦哦哦哦哦",
-                    "img": null,
-                    "imgs": [],
-                    "created_at": "2020-10-08 14:44:42",
-                    "hit": 2,
-                    "fabolus_number": 1,
-                    "respon_number": 22,
-                    "collect_number": 1,
-                    "user_info": {
-                        "id": 30,
-                        "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
-                        "nickname": "mark",
-                        "level": 1,
-                        "is_offical": 0
-                    },
-                    "is_follow": false,
-                    "is_collect": false,
-                    "lasted_resp": "2020-10-11 17:46:23",
-                    "is_fabolus": false,
-                    "is_me": false,
-                    "cat_name": "足球天地",
-                    "cat_id": 3,
-                    "is_refine": 0
-                },
                 {
                     "id": 116,
                     "user_id": 30,
@@ -2594,8 +2530,8 @@
                     "is_follow": false,
                     "is_collect": false,
                     "lasted_resp": "2020-10-07 18:56:41",
-                    "is_fabolus": false,
-                    "is_me": false,
+                    "is_fabolus": true,
+                    "is_me": true,
                     "cat_name": "足球天地",
                     "cat_id": 3,
                     "is_refine": 0
@@ -2624,42 +2560,19 @@
                     "is_follow": false,
                     "is_collect": false,
                     "lasted_resp": "2020-10-07 12:05:21",
-                    "is_fabolus": false,
-                    "is_me": false,
+                    "is_fabolus": true,
+                    "is_me": true,
                     "cat_name": "足球天地",
                     "cat_id": 3,
                     "is_refine": 0
-                },
-                {
-                    "id": 113,
-                    "user_id": 30,
-                    "title": "Yrryhg",
-                    "content": "Ffghh\n\n\n\nGyuiiii",
-                    "img": null,
-                    "imgs": [],
-                    "created_at": "2020-09-15 19:16:38",
-                    "hit": 0,
-                    "fabolus_number": 0,
-                    "respon_number": 0,
-                    "collect_number": 0,
-                    "user_info": {
-                        "id": 30,
-                        "photo": "http://live-broadcast-avatar.oss-cn-hongkong.aliyuncs.com/0e01c054f0f8efad.jpg",
-                        "nickname": "mark",
-                        "level": 1,
-                        "is_offical": 0
-                    },
-                    "is_follow": false,
-                    "is_collect": false,
-                    "lasted_resp": "2020-09-15 19:16:38",
-                    "is_fabolus": false,
-                    "is_me": false,
-                    "cat_name": "全部",
-                    "cat_id": 1,
-                    "is_refine": 1
                 }
             ],
-            "count": 5
+            "count": 2
+        },
+        "total": {
+            "post_total": 2,
+            "comment_total": 39,
+            "information_comment_total": 1
         }
     }
     }
