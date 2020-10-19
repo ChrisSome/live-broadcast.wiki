@@ -2083,7 +2083,7 @@
 
 4 发送短信（{{url}}/api/user/userSendSmg）
 
-请求方式： POST
+请求方式： GET
 是否登陆： true
 
 请求参数：
