@@ -2019,7 +2019,7 @@
 
 
 # 用户
-1 用户关注（{{url}}/api/user/doLogin）
+1 用户登录（{{url}}/api/user/doLogin）
 
 请求方式： POST
 是否登陆： true
@@ -2062,7 +2062,7 @@
     "data": null
     }
 
-3 用户推出登录（{{url}}/api/user/doLogout）
+3 用户退出登录（{{url}}/api/user/doLogout）
 
 请求方式： POST
 是否登陆： true
@@ -2123,6 +2123,26 @@
     "data": null
     }
 
+6 忘记密码（{{url}}/api/user/forgetPass）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| mobile   |  N   |  N	|手机号 |
+| password   |  N   |  N	|密码 |
+| phone_code   |  N   |  N	|手机验证码 |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": null
+    }
 
 # 个人中心
 1 用户设置（{{url}}/api/user/userSetting）
