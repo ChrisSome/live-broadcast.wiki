@@ -3384,7 +3384,7 @@
     "data": "直播间公告测试"
     }
 
-5 直播间各项数据（{{url}}/api/footBall/getClashHistory）
+6 直播间各项数据（{{url}}/api/footBall/getClashHistory）
 
 请求方式： GET
 是否登陆： true
@@ -3527,5 +3527,291 @@
             }
         ],
         "awayRecentSchedule": []
+    }
+}
+
+7 直播间公告（{{url}}/api/footBall/matchInfo）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|match_id  |-------- |----------| 3475633 |
+
+{
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "home": {
+            "firstPlayers": [
+                {
+                    "player_id": 82452,
+                    "name": "本·杜津斯基",
+                    "logo": "https://cdn.sportnanoapi.com/football/player/093d69daa884e464eb2c6aed9e4c1ae9.png",
+                    "position": "G",
+                    "shirt_number": 1
+                },
+                {
+                    "player_id": 1309254,
+                    "name": "德鲁",
+                    "logo": "",
+                    "position": "D",
+                    "shirt_number": 2
+                },
+                {
+                    "player_id": 1163834,
+                    "name": "路易斯·费尔南德斯",
+                    "logo": "",
+                    "position": "D",
+                    "shirt_number": 19
+                },
+                {
+                    "player_id": 1309253,
+                    "name": "奥斯特勒",
+                    "logo": "",
+                    "position": "D",
+                    "shirt_number": 6
+                },
+                {
+                    "player_id": 1317715,
+                    "name": "路易斯·霍尔",
+                    "logo": "",
+                    "position": "D",
+                    "shirt_number": 3
+                },
+                {
+                    "player_id": 1309257,
+                    "name": "罗伯茨",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 7
+                },
+                {
+                    "player_id": 1309251,
+                    "name": "阿什比",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 4
+                },
+                {
+                    "player_id": 1309255,
+                    "name": "费尔特",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 8
+                },
+                {
+                    "player_id": 1309256,
+                    "name": "麦克艾克伦",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 10
+                },
+                {
+                    "player_id": 1317719,
+                    "name": "刘易斯·科伊尔",
+                    "logo": "",
+                    "position": "F",
+                    "shirt_number": 15
+                },
+                {
+                    "player_id": 1105164,
+                    "name": "哈维·布莱伯利",
+                    "logo": "",
+                    "position": "F",
+                    "shirt_number": 14
+                }
+            ],
+            "alternatePlayers": [
+                {
+                    "player_id": 1123544,
+                    "name": "雅各布·班克罗夫特",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 12
+                },
+                {
+                    "player_id": 1309261,
+                    "name": "欧乌苏",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 11
+                },
+                {
+                    "player_id": 1182017,
+                    "name": "巴勃罗·马丁内斯",
+                    "logo": "",
+                    "position": "D",
+                    "shirt_number": 5
+                },
+                {
+                    "player_id": 1151868,
+                    "name": "亚历克斯·格兰瑟姆",
+                    "logo": "",
+                    "position": "G",
+                    "shirt_number": 13
+                },
+                {
+                    "player_id": 1317869,
+                    "name": "丹·纳伊勒",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 17
+                },
+                {
+                    "player_id": 1309259,
+                    "name": "乔治",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 18
+                },
+                {
+                    "player_id": 1309258,
+                    "name": "本尼恩",
+                    "logo": "",
+                    "position": "F",
+                    "shirt_number": 9
+                }
+            ],
+            "teamName": "牛津城",
+            "teamLogo": "https://cdn.sportnanoapi.com/football/team/c5c53759e4dd1bfe8b3dcfec37d0ea72.png"
+        },
+        "away": {
+            "firstPlayers": [
+                {
+                    "player_id": 48115,
+                    "name": "乔纳森·米切尔",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/6605bd06368aea630aa97174a41f0d98.png",
+                    "position": "G",
+                    "shirt_number": 13
+                },
+                {
+                    "player_id": 1137232,
+                    "name": "卢卡·拉契奇",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/d89bf1185233e815728cf91e1b71469e.png",
+                    "position": "D",
+                    "shirt_number": 15
+                },
+                {
+                    "player_id": 1161741,
+                    "name": "弗雷泽·霍斯弗",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/ae3d00ca393e2ad340ce942d245bf113.png",
+                    "position": "D",
+                    "shirt_number": 6
+                },
+                {
+                    "player_id": 17575,
+                    "name": "乔·马丁",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/a71c2cede92d400fc5976d9a14c65af8.png",
+                    "position": "D",
+                    "shirt_number": 3
+                },
+                {
+                    "player_id": 18747,
+                    "name": "马克·马歇尔",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/58734e30068395e237353c2b33a4b4f6.png",
+                    "position": "M",
+                    "shirt_number": 45
+                },
+                {
+                    "player_id": 1179470,
+                    "name": "里奇·科波亚",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 11
+                },
+                {
+                    "player_id": 41109,
+                    "name": "萨姆.霍斯金斯",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/c6076d4efc3366340eb62d082a3ad389.png",
+                    "position": "M",
+                    "shirt_number": 7
+                },
+                {
+                    "player_id": 99163,
+                    "name": "克里斯托弗·米西洛",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/d13e52a846960dc76d2ffc51ded66928.png",
+                    "position": "M",
+                    "shirt_number": 27
+                },
+                {
+                    "player_id": 114079,
+                    "name": "摩根·罗伯茨",
+                    "logo": "",
+                    "position": "M",
+                    "shirt_number": 19
+                },
+                {
+                    "player_id": 1225769,
+                    "name": "卡莱布·楚科梅卡",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/5bbaa6bc3f3cb618807261708892ddcd.png",
+                    "position": "F",
+                    "shirt_number": 30
+                },
+                {
+                    "player_id": 1110216,
+                    "name": "阿什利·本尼",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/f0a1ed0c9bb10c4b6c916fdaec58d68b.png",
+                    "position": "F",
+                    "shirt_number": 22
+                }
+            ],
+            "alternatePlayers": [
+                {
+                    "player_id": 1317861,
+                    "name": "里基·福尔摩斯",
+                    "logo": "",
+                    "position": "F",
+                    "shirt_number": 21
+                },
+                {
+                    "player_id": 1317862,
+                    "name": "迪伦·贝里",
+                    "logo": "",
+                    "position": "G",
+                    "shirt_number": 35
+                },
+                {
+                    "player_id": 45022,
+                    "name": "瑞安·沃森",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/e0f2a894cdbe313326127608bafe3c88.png",
+                    "position": "M",
+                    "shirt_number": 8
+                },
+                {
+                    "player_id": 82673,
+                    "name": "哈利·史密斯",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/fcff273a15d5ffcd39a6e712338ed494.jpg",
+                    "position": "F",
+                    "shirt_number": 9
+                },
+                {
+                    "player_id": 35646,
+                    "name": "迈克尔·哈里曼",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/8887c5023e694fad86d380e8d161ab53.png",
+                    "position": "D",
+                    "shirt_number": 2
+                },
+                {
+                    "player_id": 36740,
+                    "name": "丹尼·罗斯",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/2304834983ecc35a998aa2aac2b113dc.png",
+                    "position": "F",
+                    "shirt_number": 29
+                },
+                {
+                    "player_id": 14148,
+                    "name": "尼基·亚当斯",
+                    "logo": "http://cdn.sportnanoapi.com/football/player/7f0d6b1310d093a1c48a43894f347ec7.png",
+                    "position": "M",
+                    "shirt_number": 10
+                }
+            ],
+            "teamName": "北安普敦",
+            "teamLogo": "https://cdn.sportnanoapi.com/football/team/f63df1951baf0385aa208509823b00db.png"
+        }
     }
 }
