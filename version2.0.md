@@ -2887,15 +2887,13 @@
 # 赛事
 1 进行中比赛列表（{{url}}/api/footBall/matchListPlaying）
 
-请求方式： POST
+请求方式： GET
 是否登陆： true
 
 请求参数：
 
 |参数名称   |是否必填   |是否加入验签|参数说明 |
 |--------  |-------- |----------|--------|
-|content  |-------- |----------| 反馈内容|
-|img  |-------- |----------| 图片地址|
 
 
 返回结果 
@@ -3115,5 +3113,234 @@
             ]
         }
     }
+
+2 进行中比赛列表（{{url}}/api/footBall/matchListPlaying）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|time  |-------- |----------| 2020-11-10|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+                {
+                "home_team_name": "天津泰达",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/fccf303a6d76b8dd04d4a6f65897065c.png",
+                "away_team_name": "河南建业",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/c84767fc76b33511a0ad4120e8ba672c.png",
+                "group_num": 0,
+                "round_num": 0,
+                "competition_type": 1,
+                "competition_name": "中超",
+                "competition_color": "",
+                "match_time": "15:30",
+                "format_match_time": "2020-11-10 15:30",
+                "user_num": 48,
+                "match_id": 3475091,
+                "is_start": true,
+                "status_id": 3,
+                "is_interest": false,
+                "neutral": 1,
+                "competition_id": 542,
+                "note": "9-10名排位赛",
+                "home_scores": "[0,0,0,0,2,0,0]",
+                "away_scores": "[0,0,0,1,4,0,0]",
+                "steamLink": "http://www.miguvideo.com/mgs/website/prd/sportLive.html?mgdbId=120000121478",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 0,
+                "matching_time": 0,
+                "matching_info": {
+                    "signal_count": {
+                        "goal": [],
+                        "corner": [
+                            {
+                                "time": 5,
+                                "type": 2,
+                                "data": "5' - 5分钟，河南建业获得本场第1个角球",
+                                "position": 2,
+                                "main": 1
+                            },
+                            {
+                                "time": 5,
+                                "type": 2,
+                                "data": "5' - 第2个角球 - (河南建业)",
+                                "position": 2,
+                                "main": 1
+                            },
+                            {
+                                "time": 14,
+                                "type": 2,
+                                "data": "14' - 第3个角球 - (河南建业)",
+                                "position": 2,
+                                "main": 1
+                            },
+                            {
+                                "time": 14,
+                                "type": 2,
+                                "data": "14' - 河南建业 首先达到3个角球",
+                                "position": 2,
+                                "main": 0
+                            },
+                            {
+                                "time": 15,
+                                "type": 2,
+                                "data": "15' - 第4个角球 - (天津泰达)",
+                                "position": 1,
+                                "main": 1
+                            },
+                            {
+                                "time": 33,
+                                "type": 2,
+                                "data": "33' - 第5个角球 - (天津泰达)",
+                                "position": 1,
+                                "main": 1
+                            },
+                            {
+                                "time": 40,
+                                "type": 2,
+                                "data": "40' - 第6个角球 - (河南建业)",
+                                "position": 2,
+                                "main": 1
+                            }
+                        ],
+                        "yellow_card": [
+                            {
+                                "time": 26,
+                                "type": 3,
+                                "data": "26' - 第1张黄牌，裁判出示了本场比赛的第一张黄牌，给了(河南建业)",
+                                "position": 2,
+                                "main": 1
+                            }
+                        ],
+                        "red_card": []
+                    },
+                    "match_trend": {
+                        "count": 2,
+                        "per": 45,
+                        "data": [
+                            [
+                                60,
+                                56,
+                                -60,
+                                -68,
+                                -86,
+                                32,
+                                -100,
+                                0,
+                                0,
+                                -100,
+                                34,
+                                -60,
+                                -78,
+                                -70,
+                                70,
+                                0,
+                                -100,
+                                -20,
+                                -28,
+                                -44,
+                                -12,
+                                0,
+                                0,
+                                0,
+                                0,
+                                100,
+                                32,
+                                66,
+                                100,
+                                -100,
+                                0,
+                                100,
+                                32,
+                                38,
+                                56,
+                                46,
+                                -8,
+                                -60,
+                                -48,
+                                32,
+                                -34,
+                                -48,
+                                32,
+                                26,
+                                16,
+                                -60
+                            ],
+                            [
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ]
+                        ]
+                    },
+                    "match_id": 3475091,
+                    "time": 0,
+                    "status": 3,
+                    "match_stats": [
+                        {
+                            "type": 25,
+                            "home": 47,
+                            "away": 53
+                        },
+                        {
+                            "type": 24,
+                            "home": 10,
+                            "away": 10
+                        },
+                        {
+                            "type": 23,
+                            "home": 23,
+                            "away": 38
+                        },
+                        {
+                            "type": 22,
+                            "home": 2,
+                            "away": 3
+                        },
+                        {
+                            "type": 21,
+                            "home": 1,
+                            "away": 1
+                        }
+                    ],
+                    "score": {
+                        "home": [
+                            0,
+                            0,
+                            0,
+                            0,
+                            2,
+                            0,
+                            0
+                        ],
+                        "away": [
+                            0,
+                            0,
+                            0,
+                            1,
+                            4,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+        ]
+       
+    }
+
 
 
