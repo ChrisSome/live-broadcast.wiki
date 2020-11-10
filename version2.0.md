@@ -3114,6 +3114,7 @@
         }
     }
 
+
 2 进行中比赛列表（{{url}}/api/footBall/matchListPlaying）
 
 请求方式： GET
@@ -3343,4 +3344,188 @@
     }
 
 
+3 赛果列表（{{url}}/api/footBall/matchResult）  同上
 
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|time  |-------- |----------| 2020-11-10|
+
+4 用户关注比赛列表（{{url}}/api/footBall/userInterestMatchList）  同上
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+
+
+5 直播间公告（{{url}}/api/footBall/matchInfo）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": "直播间公告测试"
+    }
+
+5 直播间各项数据（{{url}}/api/footBall/getClashHistory）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|match_id  |-------- |----------|--------|
+
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "intvalRank": [],
+        "historyResult": [],
+        "recentResult": [],
+        "history": [],
+        "homeRecent": [
+            {
+                "home_team_name": "拉瓦纳",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/ec69c1726973501913b9ed8fa94319b5.jfif",
+                "away_team_name": "利阿达",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/f59aa5982112da40fecf15c515cf0105.png",
+                "group_num": 0,
+                "round_num": 0,
+                "competition_type": 3,
+                "competition_name": "球会友谊",
+                "competition_color": "",
+                "match_time": "00:25",
+                "format_match_time": "2020-09-17 00:25",
+                "user_num": 41,
+                "match_id": 3450522,
+                "is_start": false,
+                "status_id": 8,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 24,
+                "note": "",
+                "home_scores": "[0,0,0,0,0,0,0]",
+                "away_scores": "[1,0,0,0,0,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 2,
+                "matching_time": 0,
+                "matching_info": null
+            },
+            {
+                "home_team_name": "拉瓦纳",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/ec69c1726973501913b9ed8fa94319b5.jfif",
+                "away_team_name": "奥维多B队",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/cdb87521b32537248030bb66af1df89a.png",
+                "group_num": 0,
+                "round_num": 0,
+                "competition_type": 3,
+                "competition_name": "球会友谊",
+                "competition_color": "",
+                "match_time": "18:00",
+                "format_match_time": "2020-09-12 18:00",
+                "user_num": 38,
+                "match_id": 3448244,
+                "is_start": false,
+                "status_id": 8,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 24,
+                "note": "",
+                "home_scores": "[0,0,0,0,2,0,0]",
+                "away_scores": "[1,0,0,0,8,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 2,
+                "matching_time": 0,
+                "matching_info": null
+            }
+        ],
+        "awayRecent": [],
+        "homeRecentSchedule": [
+            {
+                "home_team_name": "拉瓦纳",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/ec69c1726973501913b9ed8fa94319b5.jfif",
+                "away_team_name": "奥维多B队",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/cdb87521b32537248030bb66af1df89a.png",
+                "group_num": 0,
+                "round_num": 0,
+                "competition_type": 3,
+                "competition_name": "球会友谊",
+                "competition_color": "",
+                "match_time": "18:00",
+                "format_match_time": "2020-09-12 18:00",
+                "user_num": 25,
+                "match_id": 3448244,
+                "is_start": false,
+                "status_id": 8,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 24,
+                "note": "",
+                "home_scores": "[0,0,0,0,2,0,0]",
+                "away_scores": "[1,0,0,0,8,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 2,
+                "matching_time": 0,
+                "matching_info": null
+            },
+            {
+                "home_team_name": "拉瓦纳",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/ec69c1726973501913b9ed8fa94319b5.jfif",
+                "away_team_name": "利阿达",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/f59aa5982112da40fecf15c515cf0105.png",
+                "group_num": 0,
+                "round_num": 0,
+                "competition_type": 3,
+                "competition_name": "球会友谊",
+                "competition_color": "",
+                "match_time": "00:25",
+                "format_match_time": "2020-09-17 00:25",
+                "user_num": 42,
+                "match_id": 3450522,
+                "is_start": false,
+                "status_id": 8,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 24,
+                "note": "",
+                "home_scores": "[0,0,0,0,0,0,0]",
+                "away_scores": "[1,0,0,0,0,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 2,
+                "matching_time": 0,
+                "matching_info": null
+            }
+        ],
+        "awayRecentSchedule": []
+    }
+}
