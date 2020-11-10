@@ -942,7 +942,7 @@
             "admin_id": 0,
             "title": "穆里尼奥变成了瓜迪奥拉 却输在没有变回自己",
             "status": 1,
-            "content": "热刺开场的343\n　　三中卫，戴尔居中，用的是他的不乱跑（实际也跑不动），钉在那里作为支柱；坦甘加与桑切斯一左一右，穆帅解释“因为他们是我们速度最快的后卫”，三中卫宽度不够，左右两人常要横向弥补两侧的空位，需要速度。\n\n　　左边翼用的是本-戴维斯，效果较差，他速度不算快，是典型的左后卫而非左边翼，踢四后卫时落位防守还凑合，但踢边翼，他跑上跑下的能力不足，进攻贡献为零，撑不起一条边。但热刺实在没人可用，塞塞尼翁太嫩，要有个切尔西的阿隆索就解决问题了。对比一下右翼的奥利耶，一人撑一条边，能跑能冲的特点被释放出来，莽人就用他的莽劲，这场表现至少不算差。\n\n　　中前卫的选人和搭配思路也很清楚。温克斯+洛塞尔索，这是热刺控与传最好的两个中前卫。343阵型，又是高位压迫踢法，中场能控住球不丢是关键，否则一旦丢球，中后场人数少，大片空当留给对手打反击（下半时这个命门就暴露出来了）。前45分钟，温克斯与洛塞尔索，加上后撤的阿里或小卢卡斯，令热刺中场运转不错，基本把狼队压住了，六成控球率，机会也不少。\n\n\n343的优势是前场点多，第一球，禁区内三点齐发拿下进球\n　　343的威力在于，一旦能控住球，队形压上去，前场攻击点多的优势就体现出来了，对方禁区附近戳着我的三个前锋，来回穿插，容易出机会。热刺第一个进球，三前锋都参与了，小卢卡斯前点没抢到，阿里中路跟进射门，贝尔温后点补射得手，这就是343的长处，禁区里点多，对手不好防。\n\n　　可以说，上半时的热刺让人眼前一亮：原来穆帅也可以不保守啊，也可以这么主动啊，343追求控制，还是高位压迫打法，这思路简直和瓜迪奥拉如出一辙啊。顺带说一句，曼城其实更适合这么踢，他们个体能力更强，控球更稳，打弱队时这么踢，往往有碾压效果。\n传控优势，却输了\n　　但热刺最后怎么就输了呢？\n\n　　输在穆里尼奥没能审时度势，没能及时的“做回自己”。\n\n　　343高压打法有利有弊，弊端是体能消耗大，一旦跑动跟不上了，阵型不再紧凑，那么后场人数少、两个边路身后空虚的弱点就容易被放大。狼队上半时被限制很严的魔鬼筋肉人特劳雷，下半场活跃起来了，若塔和希门尼斯带球向前一突十几米的镜头也多起来了，为什么？因为热刺阵型松了，尤其中场线4个人，上去--回来、上去--回来，往返次数一多，真有点跑不动了。\n\n\n第三个丢球，中场线跑不回来了\n　　仔细看第三个丢球，到最后干脆就是三打三，若塔突破时，中场温克斯和洛塞尔索溜达着都没往回追，左翼戴维斯刚顶上去，想回也回不来。一旦中场线不能提供保护，热刺三中卫就成了命门，单拎出来，这几位个人能力真不行，戴尔跑不动且动作缓慢笨拙（上半时丢球因他解围踢空），坦甘加经验不足关键时容易慌，桑切斯也不是独当一面的人物，这样的三中卫，在没有保护的情况下对上狼队个人能力出色的三前锋，怎能不出纰漏？\n\n热刺中卫个人能力真不行\n　　穆里尼奥赛后总结败因时说了两点：“很长时间段，我们没有侵略性（aggression）和残忍性（ruthlessness），我们太温柔了（too nice）……狼队的个人能力给了我们麻烦。”没有侵略性是说逼抢放松了，太温柔不够残忍是说该犯规时没犯规（穆帅还举例说狼队内维斯铲小卢卡斯、登东克尔最后一分钟铲球吃黄牌，“这才是该有的方式”），结果让狼队的个人能力释放了出来。\n\n　　唯独没说自己的原因。\n\n　　穆里尼奥下半时的临场指挥，反应确实慢了。跑不动、逼不住的苗头逐渐显现出来，但穆帅却一直在观望，直到被反超为3比2，到76分钟才开始换人变阵。\n\n　　晚了。\n\n　　也许穆帅本来是这样打算的，下半时先看一看，到60分钟左右再调整，但狼队57分钟就扳平了比分，这打乱了穆帅的整体规划，想赢下三分的欲望太强，干扰了他的临场判断，以至于咬牙硬挺这套343，希望进一个再收兵，却忽视了场上越来越明显的松散迹象。\n\n　　如果有时光机，穆帅也许会想回到下半时开场时，把这套攻击型343变一变，调整为以守为主、收缩防线的策略。板凳上有阿尔德韦雷尔德、维尔通亨和恩东贝莱，由攻变守是有棋子可用的。这不也是穆里尼奥最擅长的吗？在下半时做回自己，踢得保守一点，不给狼队冲起来的空间，结果会不会有所不同？",
+            "content": "热刺开场的343\n　　，",
             "hit": 4,
             "fabolus_number": 0,
             "created_at": "2020-09-23 13:37:35",
@@ -1134,9 +1134,9 @@
         }
     }
 
-7 发表评论（{{url}}/api/information/informationComment）
+8 发表评论（{{url}}/api/information/informationComment）
 
-请求方式： GET
+请求方式： POST
 是否登陆： true
 
 请求参数：
@@ -1156,7 +1156,7 @@
     "data": null
     }
 
-8 二级评论（{{url}}/api/information/informationChildComment）
+9 二级评论（{{url}}/api/information/informationChildComment）
 
 请求方式： GET
 是否登陆： true
@@ -1207,6 +1207,123 @@
             }
         }
     ]
+    }
+
+
+10 二级评论（{{url}}/api/information/getCategoryInformation）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "banner": [
+            {
+                "img": "http://k.sinaimg.cn/n/sports/2_ori/dfic/49d350e9/122/w1024h698/20200922/20ed-izmihnu1111484.jpg/w170h115hdp.jpg",
+                "title": "sdfgdgd",
+                "information_id": 1
+            },
+            {
+                "img": "http://n.sinaimg.cn/sports/630/w360h270/20200922/27ca-izmihnu1140882.jpg",
+                "title": "国米昂首晋级欧联16强 孔蒂实验4后卫战术大获成功",
+                "information_id": 2
+            }
+        ],
+        "matches": [
+            {
+                "home_team_name": "彼得罗巴甫尔基锡沙尔",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/878deb199becd0f4e22d97df1fe90689.png",
+                "away_team_name": "卡伊萨尔",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/403bd68b4370ee76b7bfb01aa793fd02.png",
+                "group_num": 0,
+                "round_num": 11,
+                "competition_type": 1,
+                "competition_name": "哈萨超",
+                "competition_color": "",
+                "match_time": "16:00",
+                "format_match_time": "2020-09-28 16:00",
+                "user_num": 21,
+                "match_id": 3295840,
+                "is_start": false,
+                "status_id": 1,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 356,
+                "note": "",
+                "home_scores": "[0,0,0,0,0,0,0]",
+                "away_scores": "[0,0,0,0,0,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 0,
+                "matching_time": 0,
+                "matching_info": null
+            },
+            {
+                "home_team_name": "卡拉干达矿工",
+                "home_team_logo": "https://cdn.sportnanoapi.com/football/team/7d7e431fc196682b785b0558b77d182a.png",
+                "away_team_name": "卡斯比阿克套",
+                "away_team_logo": "https://cdn.sportnanoapi.com/football/team/31daa109ef7da84540384c59ec0d446f.png",
+                "group_num": 0,
+                "round_num": 11,
+                "competition_type": 1,
+                "competition_name": "哈萨超",
+                "competition_color": "",
+                "match_time": "19:00",
+                "format_match_time": "2020-09-28 19:00",
+                "user_num": 32,
+                "match_id": 3295839,
+                "is_start": false,
+                "status_id": 1,
+                "is_interest": false,
+                "neutral": 0,
+                "competition_id": 356,
+                "note": "",
+                "home_scores": "[0,0,0,0,0,0,0]",
+                "away_scores": "[0,0,0,0,0,0,0]",
+                "steamLink": "",
+                "line_up": false,
+                "mlive": true,
+                "home_win": 0,
+                "matching_time": 0,
+                "matching_info": null
+            }
+        ],
+        "information": {
+            "list": [
+                {
+                    "id": 2,
+                    "title": "国米昂首晋级欧联16强 孔蒂实验4后卫战术大获成功",
+                    "img": "http://cms-bucket.ws.126.net/2020/0228/67458887p00q6efqi00qqc000o100h0c.png?imageView&thumbnail=550x0",
+                    "status": 1,
+                    "is_fabolus": false,
+                    "fabolus_number": 2,
+                    "respon_number": 27,
+                    "competition_id": 356,
+                    "created_at": "2020-09-23 13:42:20",
+                    "is_title": true,
+                    "competition_short_name_zh": "哈萨超",
+                    "user_info": {
+                        "id": 1,
+                        "nickname": "123",
+                        "photo": "https://www.gravatar.com/avatar/f2bd209433d35dc8b070b357b88c9120?s=120&d=identicon",
+                        "level": 1,
+                        "is_offical": 0
+                    }
+                }
+            ],
+            "count": 1
+        }
+    }
     }
 
 
@@ -2013,9 +2130,32 @@
 
 |参数名称   |是否必填   |是否加入验签 |参数说明 |
 |-------- |--------  |----------|--------|
-|type |--------  |----------|0:获取国家列表 1获取该国家赛事|
 |category_id |--------  |----------|分类id|
 |country_id |--------  |----------|国家id|
+
+13 根据大洲获取赛事（{{url}}/api/footBall/getContinentCompetition）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|-------- |--------  |----------|--------|
+|category_id |--------  |----------|洲id|
+
+
+ {
+    "code": 0,
+    "msg": "ok",
+    "data": [
+        {
+            "competition_id": 1,
+            "short_name_zh": "世界杯",
+            "logo": "https://cdn.sportnanoapi.com/football/competition/3901a01c4d76ef57fa641b37bf09d297.png"
+        },
+        ]
+    }
 
 
 # 用户
@@ -2039,7 +2179,17 @@
     {
     "code": 0,
     "msg": "ok",
-    "data": null
+    "data": {
+        "id": 1,
+        "nickname": 1,
+        "photo": 1,
+        "point": 1,
+        "level": 1,
+        "is_offical": 1,
+        "mobile": 1,
+        "notice_setting": 1,
+        "wx_name": 1,
+    }
     }
 
 2 用户关注（{{url}}/api/user/userFollow）
@@ -2120,7 +2270,17 @@
     {
     "code": 0,
     "msg": "ok",
-    "data": null
+    "data": {
+        "id": 1,
+        "nickname": 1,
+        "photo": 1,
+        "point": 1,
+        "level": 1,
+        "is_offical": 1,
+        "mobile": 1,
+        "notice_setting": 1,
+        "wx_name": 1,
+    }
     }
 
 6 忘记密码（{{url}}/api/user/forgetPass）
@@ -2143,6 +2303,134 @@
     "msg": "ok",
     "data": null
     }
+
+7 微信登录（{{url}}/api/user/wxLogin）
+
+请求方式： POST
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| mobile   |  N   |  N	|手机号 |
+| password   |  N   |  N	|密码 |
+| phone_code   |  N   |  N	|手机验证码 |
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 1,
+        "nickname": 1,
+        "photo": 1,
+        "point": 1,
+        "level": 1,
+        "is_offical": 1,
+        "mobile": 1,
+        "notice_setting": 1,
+        "wx_name": 1,
+    }
+    }
+
+8 检查验证码（{{url}}/api/user/checkPhoneCode）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+| code   |  N   |  N	|验证码 |
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "id": 1,
+        "nickname": 1,
+        "photo": 1,
+        "point": 1,
+        "level": 1,
+        "is_offical": 1,
+        "mobile": 1,
+        "notice_setting": 1,
+        "wx_name": 1,
+    }
+    }
+
+9 绑定微信（{{url}}/api/user/thirdLogin）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "wx_photo": '',
+        "wx_name": '',
+        "third_wx_unionid": '',
+        "photo": '
+     }
+    }
+
+10 解绑微信（{{url}}/api/user/unBindWx）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": true
+    }
+
+11 上传（{{url}}/api/user/ossUpload）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签 |参数说明 |
+|--------  |--------  |----------|--------|
+
+
+返回结果 
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "imgUrl": '',
+       
+    }
+    }
+
+
 
 # 个人中心
 1 用户设置（{{url}}/api/user/userSetting）
@@ -2508,7 +2796,7 @@
 
 12 任务列表（{{url}}/api/user/getAvailableTask）
 
-请求方式： POST
+请求方式： GET
 是否登陆： true
 
 请求参数：
@@ -2718,7 +3006,7 @@
 
 15 违规记录（{{url}}/api/user/foulCenter）
 
-请求方式： POST
+请求方式： GET
 是否登陆： true
 
 请求参数：
@@ -2792,7 +3080,7 @@
 
 17 违规详情（{{url}}/api/user/foulItemInfo）
 
-请求方式： POST
+请求方式： GET
 是否登陆： true
 
 请求参数：
@@ -3530,7 +3818,7 @@
     }
 }
 
-7 直播间公告（{{url}}/api/footBall/matchInfo）
+7 比赛阵容（{{url}}/api/footBall/lineUpDetail）
 
 请求方式： GET
 是否登陆： true
@@ -3816,4 +4104,212 @@
         }
     }
     }
- 
+
+8 赛事列表（{{url}}/api/footBall/competitionList）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+        "hot": [
+            {
+                "competition_id": 45,
+                "short_name_zh": "欧洲杯",
+                "is_notice": true
+            },
+            {
+                "competition_id": 47,
+                "short_name_zh": "欧联杯",
+                "is_notice": true
+            },
+            {
+                "competition_id": 542,
+                "short_name_zh": "中超",
+                "is_notice": true
+            }
+        ],
+        "F": [
+            {
+                "competition_id": 195,
+                "short_name_zh": "芬超",
+                "is_notice": true
+            },
+            {
+                "competition_id": 1940,
+                "short_name_zh": "芬丙",
+                "is_notice": true
+            },
+            {
+                "competition_id": 3053,
+                "short_name_zh": "斐济女联",
+                "is_notice": true
+            },
+            {
+                "competition_id": 1746,
+                "short_name_zh": "菲律甲",
+                "is_notice": true
+            }
+        ],
+        "G": [
+            {
+                "competition_id": 486,
+                "short_name_zh": "哥斯甲",
+                "is_notice": true
+            },
+            {
+                "competition_id": 385,
+                "short_name_zh": "格鲁甲",
+                "is_notice": true
+            },
+            {
+                "competition_id": 386,
+                "short_name_zh": "格鲁乙",
+                "is_notice": true
+            }
+        ],
+        "H": [
+            {
+                "competition_id": 356,
+                "short_name_zh": "哈萨超",
+                "is_notice": true
+            },
+            {
+                "competition_id": 357,
+                "short_name_zh": "哈萨甲",
+                "is_notice": true
+            }
+        ],
+        "J": [
+            {
+                "competition_id": 2984,
+                "short_name_zh": "加拿职",
+                "is_notice": true
+            }
+        ],
+        "K": [
+            {
+                "competition_id": 1785,
+                "short_name_zh": "卡塔乙",
+                "is_notice": true
+            }
+        ],
+        "L": [
+            {
+                "competition_id": 2979,
+                "short_name_zh": "老挝超",
+                "is_notice": true
+            }
+        ],
+        "M": [
+            {
+                "competition_id": 2115,
+                "short_name_zh": "墨女超",
+                "is_notice": true
+            },
+            {
+                "competition_id": 465,
+                "short_name_zh": "墨西超",
+                "is_notice": true
+            },
+            {
+                "competition_id": 457,
+                "short_name_zh": "美职业",
+                "is_notice": true
+            }
+        ],
+        "Z": [
+            {
+                "competition_id": 1928,
+                "short_name_zh": "中台联",
+                "is_notice": true
+            },
+            {
+                "competition_id": 543,
+                "short_name_zh": "中甲",
+                "is_notice": true
+            }
+        ]
+    }
+    }
+
+ 9 关注赛事（{{url}}/api/footBall/interestCompetition）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|competition_id  |-------- |----------|--------|
+
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data":  true
+    }
+
+# 其他
+ 1 热更新和审核检测接口（{{url}}/api/system/hotreload）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+|version  |-------- |----------|版本号|
+|phone_type  |-------- |----------|机型|
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data":  {
+        "is_new": 1,
+        "accoucement": {
+            "id": 1,
+            "title": "公告标题",
+            "content": "公告内容",
+            "created_at": "2020-07-26 12:16:56"
+        },
+        "shield_live": true,
+        "wgt_url": "http://download.yemaoty.cn/WGT/__UNI__0AC1311.wgt"
+    }
+    }
+
+ 2 获取开屏广告接口（{{url}}/api/system/adImgs）
+
+请求方式： GET
+是否登陆： true
+
+请求参数：
+
+|参数名称   |是否必填   |是否加入验签|参数说明 |
+|--------  |-------- |----------|--------|
+
+
+    {
+    "code": 0,
+    "msg": "ok",
+    "data":  
+        "img": "http://live-broadcast-system.oss-cn-hongkong.aliyuncs.com/e44e1023d520f507.jpg",
+        "url": "https://www.baidu.com",
+        "countDown": 3,
+        "is_force": false,
+        "is_open": false
+    }
+    }
