@@ -3541,8 +3541,8 @@
 |--------  |-------- |----------|--------|
 |match_id  |-------- |----------| 3475633 |
 
-  
-   {
+
+    {
     "code": 0,
     "msg": "ok",
     "data": {
@@ -3815,4 +3815,5 @@
             "teamLogo": "https://cdn.sportnanoapi.com/football/team/f63df1951baf0385aa208509823b00db.png"
         }
     }
-}
+    }
+ 
